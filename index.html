@@ -1,0 +1,1307 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics>
+<title>Madeet × Pleine Image Live — organiser et produire vos événements, partout</title>
+<meta name="description" content="Agence événementielle internationale et régie technique sous un seul contrat : conception, lieux et logistique par Madeet ; son, lumière, écrans, captation et diffusion en direct par Pleine Image Live. Conventions, congrès, assemblées générales, roadshows.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#0C0E11">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Madeet × Pleine Image Live">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Madeet × Pleine Image Live — organiser et produire vos événements">
+<meta property="og:description" content="Deux métiers, un interlocuteur : l'organisation de l'événement et sa production technique, de Paris à l'international.">
+<link rel="preload" href="assets/photos/regie-conference-atrium.jpg" as="image">
+<link rel="preload" href="fonts/barlow-condensed-300.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<style>
+@font-face{font-family:'Barlow Condensed';src:url('fonts/barlow-condensed-300.woff2') format('woff2');font-weight:300;font-display:swap}
+@font-face{font-family:'Barlow Condensed';src:url('fonts/barlow-condensed-400.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Barlow Condensed';src:url('fonts/barlow-condensed-600.woff2') format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:'Barlow';src:url('fonts/barlow-400.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Barlow';src:url('fonts/barlow-500.woff2') format('woff2');font-weight:500;font-display:swap}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #0F98FA;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms !important;transition-duration:.001ms !important}}
+:root{
+--blue-800:#023B64;--blue-700:#024D82;--blue-600:#035D9E;--blue-400:#0485E1;--blue-300:#0F98FA;--blue-050:#EAF5FE;
+--mad:#D0A828;--mad-ink:#7A5E12;--mad-dk:#A8851F;--mad-050:#FBF6E6;
+--bg:#FFFFFF;--bg-alt:#F4F3F0;--bg-sunken:#ECEAE5;
+--text:#14171A;--text-muted:#545454;--text-subtle:#5B6169;
+--line:#DFDCD6;--line-strong:#B9B4AB;
+--accent:var(--blue-600);--accent-hover:var(--blue-700);--on-accent:#FFFFFF;
+--ink-bg:#0C0E11;--ink-text:#F5F6F7;--ink-muted:#9BA2AD;--ink-line:rgba(255,255,255,.14);
+--fd:'Barlow Condensed','Arial Narrow',sans-serif;--fb:'Barlow',system-ui,sans-serif;
+--ls:.16em;
+--gx:20px;--gut:20px;--h1:3rem;--h2:1.875rem;--spy:56px;--num:2.5rem;
+--cols-2:1fr;--cols-3:1fr;--cols-4:repeat(2,1fr);--cols-hero:1fr;--cols-form:1fr;--cols-footer:1fr;
+--nav-d:none;--menu-d:inline-flex;--cta-d:inline-flex;--wordmark-d:none;--hero-min:auto;--hero-ar:4/3;
+--nav-fs:.9375rem;--nav-gap:1.25rem;--cta-px:.8125rem;--split-bl:0;--split-pl:0;--score-top-d:flex;--score-aside-d:none;--aside-pos:static;--step-labels:none;--header-off:74px
+}
+@media (min-width:480px){:root{--wordmark-d:block}}
+@media (min-width:768px){:root{--gut:40px;--gx:32px;--h1:4.25rem;--h2:2.5rem;--spy:80px;--num:3rem;--cols-2:1fr 1fr;--cols-3:repeat(2,1fr);--cols-4:repeat(4,1fr);--cols-hero:1fr .82fr;--cols-form:1.5fr 1fr;--cols-footer:1.4fr 1fr 1fr;--hero-min:600px;--hero-ar:auto;--nav-fs:.875rem;--nav-gap:1rem;--split-bl:1px solid var(--line);--split-pl:var(--gx);--score-top-d:none;--score-aside-d:block;--aside-pos:sticky;--step-labels:block}}
+@media (min-width:900px){:root{--wordmark-d:block}}
+@media (min-width:1100px){:root{--nav-d:flex;--menu-d:none}}
+@media (min-width:1200px){:root{--gut:64px;--gx:40px;--h1:5.25rem;--h2:2.875rem;--spy:96px;--num:3.5rem;--cols-3:repeat(3,1fr);--nav-gap:1.75rem;--cta-px:1.375rem;--hero-min:700px}}
+@media (min-width:1500px){:root{--gut:140px;--h1:6.25rem;--h2:3.125rem;--spy:112px}}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--fb);font-size:1.0625rem;line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{margin:0;font-family:var(--fd);font-weight:300;line-height:1.03;letter-spacing:-.015em}
+p,ul,li{margin:0;padding:0;list-style:none}
+a{color:var(--accent)}
+a:hover{color:var(--accent-hover)}
+img,svg{display:block;max-width:100%}
+</style>
+<script src="./i18n-madeet.js"></script>
+<template id="__bundler_thumbnail"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><rect width="400" height="400" fill="#0C0E11"/><rect x="0" y="0" width="200" height="400" fill="#035D9E"/><rect x="200" y="0" width="200" height="400" fill="#D0A828"/><text x="200" y="235" text-anchor="middle" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="140" fill="#0C0E11">M×PI</text></svg></template>
+</helmet>
+
+<div style="min-height:100vh;background:var(--bg);--mad:{{ madVar }};--accent:{{ accentVar }}">
+
+  <noscript>
+    <div style="max-width:72ch;margin:0 auto;padding:40px 20px;font-family:'Barlow',system-ui,sans-serif;line-height:1.65">
+      <h1>Madeet × Pleine Image Live</h1>
+      <p>Madeet conçoit et pilote vos événements professionnels B2B et B2C à l'échelle internationale : lieux, logistique, inscriptions, accueil. Pleine Image Live en assure la production technique : régie, son, lumière, écrans, captation multicaméra et diffusion en direct. Un seul contrat, un seul interlocuteur.</p>
+      <p>Contact : contact@madeet.com, +33 7 56 99 63 56 — contact@pleineimage.com, 09 70 30 07 31.</p>
+    </div>
+  </noscript>
+
+  <header style="position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px var(--gut)">
+    <a href="#" onClick="{{ goHome }}" style="display:inline-flex;flex:none;align-items:center;gap:.75rem;text-decoration:none;cursor:pointer;white-space:nowrap" aria-label="Madeet × Pleine Image Live — accueil">
+      <img src="assets/madeet-wordmark.png" alt="Madeet" style="height:26px;width:auto;flex:none">
+      <span aria-hidden="true" style="font-family:var(--fd);font-size:1.5rem;font-weight:400;line-height:1;color:var(--text);opacity:.85">×</span>
+      <svg viewBox="0 0 312.368 351.111" fill="currentColor" aria-hidden="true" style="height:26px;width:auto;color:var(--accent);flex:none">
+        <path transform="translate(89.535 249.841)" d="M47.77-139.73q13.34 0 21.4 10.06t8.06 26.56q0 16.34-8.06 26.28-8.06 9.96-21.2 9.95H24.28q-.8 0-.8.8v64.1Q23.48 0 21.5 0h-2q-1.98 0-1.98-1.98v-135.75q0-2 1.98-2Zm-.2 67.48q10.56 0 17.12-8.45 6.58-8.48 6.58-22.4 0-13.95-6.58-22.5t-17.11-8.56h-23.3q-.8 0-.8.8v60.31q0 .8.8.8Zm0 0"></path>
+        <path transform="translate(188.662 249.841)" d="M19.5 0q-1.98 0-1.98-1.98v-135.36q0-1.99 1.98-1.99h2q1.98 0 1.98 1.99V-1.98Q23.48 0 21.5 0Zm0 0"></path>
+        <path fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="3.99" d="M296.07 50.41V21.13"></path>
+        <path fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="3.99" d="M281.43 35.77h29.29"></path>
+        <path fill="none" stroke="currentColor" stroke-miterlimit="10" stroke-width="7.797" d="M301.17 60.63v254.9H17.47V30.46h251.05"></path>
+      </svg>
+      <span style="display:var(--wordmark-d);font-family:var(--fd);font-size:.8125rem;font-weight:400;letter-spacing:.2em;text-transform:uppercase;color:var(--text);line-height:1;white-space:nowrap">Pleine Image <span style="color:var(--accent);font-weight:600">Live</span></span>
+    </a>
+
+    <nav style="display:var(--nav-d);align-items:baseline;gap:var(--nav-gap);white-space:nowrap">
+      <a href="#" data-t="nav.evenements" onClick="{{ goEv }}" style="font-family:var(--fd);font-size:var(--nav-fs);font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:{{ cEv }};text-decoration:none;padding-bottom:5px;border-bottom:1px solid {{ ulEv }};transition:color .2s ease,border-bottom-color .2s ease" style-hover="color:var(--text)">Événements</a>
+      <a href="#" data-t="nav.dispositifs" onClick="{{ goDi }}" style="font-family:var(--fd);font-size:var(--nav-fs);font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:{{ cDi }};text-decoration:none;padding-bottom:5px;border-bottom:1px solid {{ ulDi }};transition:color .2s ease,border-bottom-color .2s ease" style-hover="color:var(--text)">Dispositifs</a>
+      <a href="#" data-t="nav.methode" onClick="{{ goMe }}" style="font-family:var(--fd);font-size:var(--nav-fs);font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:{{ cMe }};text-decoration:none;padding-bottom:5px;border-bottom:1px solid {{ ulMe }};transition:color .2s ease,border-bottom-color .2s ease" style-hover="color:var(--text)">Méthode</a>
+      <a href="#" data-t="nav.references" onClick="{{ goRe }}" style="font-family:var(--fd);font-size:var(--nav-fs);font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:{{ cRe }};text-decoration:none;padding-bottom:5px;border-bottom:1px solid {{ ulRe }};transition:color .2s ease,border-bottom-color .2s ease" style-hover="color:var(--text)">Références</a>
+    </nav>
+
+    <span role="group" aria-label="Langue" style="display:var(--nav-d);align-items:baseline;gap:.4375rem;font-family:var(--fd);font-size:var(--nav-fs);font-weight:600;letter-spacing:.1em;text-transform:uppercase">
+      <button type="button" onClick="{{ setFr }}" aria-pressed="{{ prFr }}" style="background:none;border:0;padding:0 0 4px;cursor:pointer;font:inherit;letter-spacing:inherit;color:{{ cFr }};border-bottom:1px solid {{ ulFr }};transition:color .2s ease">FR</button>
+      <span aria-hidden="true" style="color:var(--line-strong)">/</span>
+      <button type="button" onClick="{{ setEn }}" aria-pressed="{{ prEn }}" style="background:none;border:0;padding:0 0 4px;cursor:pointer;font:inherit;letter-spacing:inherit;color:{{ cEn }};border-bottom:1px solid {{ ulEn }};transition:color .2s ease">EN</button>
+      <span aria-hidden="true" style="color:var(--line-strong)">/</span>
+      <button type="button" onClick="{{ setEs }}" aria-pressed="{{ prEs }}" style="background:none;border:0;padding:0 0 4px;cursor:pointer;font:inherit;letter-spacing:inherit;color:{{ cEs }};border-bottom:1px solid {{ ulEs }};transition:color .2s ease">ES</button>
+    </span>
+
+    <a href="#" data-t="cta.devis" onClick="{{ goCo }}" style="display:var(--cta-d);align-items:center;justify-content:center;font-family:var(--fd);font-size:var(--nav-fs);font-weight:600;letter-spacing:.13em;text-transform:uppercase;white-space:nowrap;min-height:44px;padding:.75rem var(--cta-px);background:var(--accent);border:1px solid var(--accent);color:#fff;text-decoration:none;line-height:1;transition:background-color .22s ease,transform .28s cubic-bezier(.2,.7,.3,1)" style-hover="background:var(--accent-hover);border-color:var(--accent-hover);transform:translateY(-2px)">Demander un devis</a>
+
+    <button onClick="{{ openMenu }}" aria-label="Ouvrir le menu" style="display:var(--menu-d);align-items:center;gap:.5rem;min-height:44px;background:none;border:0;cursor:pointer;font-family:var(--fd);font-size:var(--nav-fs);font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--text);padding:0">
+      Menu
+      <span style="display:flex;flex-direction:column;gap:4px;width:20px"><span style="height:1px;background:var(--text)"></span><span style="height:1px;background:var(--text)"></span></span>
+    </button>
+  </header>
+
+  <sc-if value="{{ isHome }}" hint-placeholder-val="{{ true }}">
+  <div data-screen-label="Accueil">
+    <section style="position:relative;background:var(--ink-bg);color:var(--ink-text);min-height:var(--hero-min);display:flex;align-items:center;padding:calc(var(--spy) * 1.05) var(--gut) var(--spy);overflow:hidden">
+      <div style="position:relative;z-index:2;display:grid;grid-template-columns:var(--cols-hero);gap:calc(var(--gx) * 1.6);align-items:center;width:100%;max-width:1600px;margin:0 auto">
+        <div>
+          <p data-t="home.over" style="font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--ink-muted)">Agence événementielle &amp; régie technique</p>
+          <h1 style="font-size:var(--h1);margin-top:1.25rem;text-wrap:pretty"><span data-t="home.h1a" style="color:var(--mad)">Organiser l'événement</span><span data-t="home.h1b">, </span><span data-t="home.h1c" style="color:var(--blue-300)">produire l'image</span><span data-t="home.h1d"> : un seul contrat.</span></h1>
+          <p data-t="home.lede" style="font-size:1.1875rem;color:var(--ink-muted);margin-top:1.75rem;max-width:58ch;text-wrap:pretty">Madeet conçoit et pilote l'événement — lieux, logistique, inscriptions, accueil des participants. Pleine Image Live en assure toute la technique — son, lumière, écrans, captation multicaméra et diffusion en direct. Deux métiers, un interlocuteur, de Paris à l'international.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:.875rem;margin-top:2.25rem">
+            <a href="#" data-t="cta.brief" onClick="{{ goCo }}" style="display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.875rem 1.5rem;font-family:var(--fd);font-size:.875rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;background:var(--mad);border:1px solid var(--mad);color:#14171A;text-decoration:none;line-height:1;transition:background-color .22s ease,transform .28s cubic-bezier(.2,.7,.3,1)" style-hover="background:#E0B834;transform:translateY(-2px)">Déposer un brief</a>
+            <a href="#" data-t="cta.voirdisp" onClick="{{ goDi }}" style="display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.875rem 1.5rem;font-family:var(--fd);font-size:.875rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;background:none;border:1px solid var(--ink-line);color:var(--ink-text);text-decoration:none;line-height:1;transition:border-color .22s ease,color .22s ease" style-hover="border-color:#fff;color:#fff">Voir les dispositifs</a>
+          </div>
+        </div>
+        <figure style="margin:0">
+          <img src="assets/photos/regie-conference-atrium.jpg" alt="Régie technique installée en fond de salle lors d'une conférence" loading="eager" style="width:100%;aspect-ratio:var(--hero-ar);height:auto;object-fit:cover;filter:saturate(.92)">
+        </figure>
+      </div>
+    </section>
+
+    <section style="background:var(--bg);padding:var(--spy) 0">
+      <div style="max-width:1600px;margin:0 auto;padding:0 var(--gut)">
+        <h2 data-t="home.partage.h" style="font-size:var(--h2);max-width:26ch;text-wrap:pretty">Le partage des rôles est écrit d'avance.</h2>
+        <div style="display:grid;grid-template-columns:var(--cols-2);gap:calc(var(--gx) * 1.5);margin-top:calc(var(--spy) * .7)">
+          <div>
+            <p style="height:3px;background:var(--mad);width:56px"></p>
+            <h3 data-t="home.mad.h" style="font-size:1.875rem;font-weight:400;letter-spacing:0;margin-top:1.25rem">Madeet organise</h3>
+            <p data-t="home.mad.p" style="color:var(--text-muted);margin-top:.75rem;max-width:48ch">Agence événementielle B2B et B2C à l'échelle internationale, adossée à un réseau de partenaires et de lieux d'exception.</p>
+            <ul style="display:flex;flex-direction:column;margin-top:1.5rem">
+              <li data-t="home.mad.l1" style="padding:.8125rem 0;border-top:1px solid var(--line);transition:padding-left .3s cubic-bezier(.2,.7,.3,1),color .3s ease" style-hover="padding-left:.625rem;color:var(--text)">Conception, scénographie et fil conducteur</li>
+              <li data-t="home.mad.l2" style="padding:.8125rem 0;border-top:1px solid var(--line);transition:padding-left .3s cubic-bezier(.2,.7,.3,1),color .3s ease" style-hover="padding-left:.625rem;color:var(--text)">Recherche de lieux, négociation, contrats</li>
+              <li data-t="home.mad.l3" style="padding:.8125rem 0;border-top:1px solid var(--line);transition:padding-left .3s cubic-bezier(.2,.7,.3,1),color .3s ease" style-hover="padding-left:.625rem;color:var(--text)">Logistique, transports, hébergement, restauration</li>
+              <li data-t="home.mad.l4" style="padding:.8125rem 0;border-top:1px solid var(--line);transition:padding-left .3s cubic-bezier(.2,.7,.3,1),color .3s ease" style-hover="padding-left:.625rem;color:var(--text)">Inscriptions, billetterie, accueil et badges</li>
+              <li data-t="home.mad.l5" style="padding:.8125rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">Coordination des intervenants et du programme</li>
+            </ul>
+          </div>
+          <div style="border-left:var(--split-bl);padding-left:var(--split-pl)">
+            <p style="height:3px;background:var(--accent);width:56px"></p>
+            <h3 data-t="home.pi.h" style="font-size:1.875rem;font-weight:400;letter-spacing:0;margin-top:1.25rem">Pleine Image Live produit</h3>
+            <p data-t="home.pi.p" style="color:var(--text-muted);margin-top:.75rem;max-width:48ch">Équipe de production audiovisuelle depuis 2012 : régie, captation, direct et post-production sous le même toit, aux portes de Paris.</p>
+            <ul style="display:flex;flex-direction:column;margin-top:1.5rem">
+              <li data-t="home.pi.l1" style="padding:.8125rem 0;border-top:1px solid var(--line);transition:padding-left .3s cubic-bezier(.2,.7,.3,1),color .3s ease" style-hover="padding-left:.625rem;color:var(--text)">Bureau d'étude et direction technique sur site</li>
+              <li data-t="home.pi.l2" style="padding:.8125rem 0;border-top:1px solid var(--line);transition:padding-left .3s cubic-bezier(.2,.7,.3,1),color .3s ease" style-hover="padding-left:.625rem;color:var(--text)">Sonorisation, micros HF, mixage en régie</li>
+              <li data-t="home.pi.l3" style="padding:.8125rem 0;border-top:1px solid var(--line);transition:padding-left .3s cubic-bezier(.2,.7,.3,1),color .3s ease" style-hover="padding-left:.625rem;color:var(--text)">Création lumière, écrans LED, vidéoprojection</li>
+              <li data-t="home.pi.l4" style="padding:.8125rem 0;border-top:1px solid var(--line);transition:padding-left .3s cubic-bezier(.2,.7,.3,1),color .3s ease" style-hover="padding-left:.625rem;color:var(--text)">Captation multicaméra, streaming multiplateforme</li>
+              <li data-t="home.pi.l5" style="padding:.8125rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">Montage, habillage et livrables après l'événement</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="background:var(--bg-alt);padding:var(--spy) 0">
+      <div style="max-width:1600px;margin:0 auto;padding:0 var(--gut)">
+        <p data-t="home.entrees.over" style="font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--text-subtle)">Par où vous entrez</p>
+        <h2 data-t="home.entrees.h" style="font-size:var(--h2);margin-top:1rem;max-width:30ch;text-wrap:pretty">Trois façons de travailler avec nous.</h2>
+        <div style="display:grid;grid-template-columns:var(--cols-3);gap:calc(var(--gx) * 1.25);margin-top:calc(var(--spy) * .7)">
+          <article style="display:flex;flex-direction:column;background:var(--bg);padding:1.75rem;border-top:3px solid var(--mad);transition:transform .35s cubic-bezier(.2,.7,.3,1),box-shadow .35s ease" style-hover="transform:translateY(-5px);box-shadow:0 14px 34px rgba(20,23,26,.10)">
+            <h3 data-t="home.e1.h" style="font-size:1.5rem;font-weight:400;letter-spacing:0">Grands comptes et corporates</h3>
+            <p data-t="home.e1.p" style="color:var(--text-muted);font-size:.9375rem;margin-top:.75rem">Vous avez un objectif et une date. Nous prenons l'événement de bout en bout : le lieu, la production, la scène, la diffusion et les images qui en restent.</p>
+            <a href="#" data-t="home.e1.a" onClick="{{ goEv }}" style="display:inline-flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:1.5rem;font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--mad-ink);text-decoration:none" style-hover="text-decoration:underline">Types d'événements</a>
+          </article>
+          <article style="display:flex;flex-direction:column;background:var(--bg);padding:1.75rem;border-top:3px solid var(--accent);transition:transform .35s cubic-bezier(.2,.7,.3,1),box-shadow .35s ease" style-hover="transform:translateY(-5px);box-shadow:0 14px 34px rgba(20,23,26,.10)">
+            <h3 data-t="home.e2.h" style="font-size:1.5rem;font-weight:400;letter-spacing:0">Agences et producteurs</h3>
+            <p data-t="home.e2.p" style="color:var(--text-muted);font-size:.9375rem;margin-top:.75rem">Vous tenez déjà l'événement, il vous manque la technique. Régie, son, lumière, écrans et direct en prestation seule, avec vos équipes et vos process.</p>
+            <a href="#" data-t="home.e2.a" onClick="{{ goDi }}" style="display:inline-flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:1.5rem;font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--accent);text-decoration:none" style-hover="text-decoration:underline">Dispositifs techniques</a>
+          </article>
+          <article style="display:flex;flex-direction:column;background:var(--bg);padding:1.75rem;border-top:3px solid var(--text);transition:transform .35s cubic-bezier(.2,.7,.3,1),box-shadow .35s ease" style-hover="transform:translateY(-5px);box-shadow:0 14px 34px rgba(20,23,26,.10)">
+            <h3 data-t="home.e3.h" style="font-size:1.5rem;font-weight:400;letter-spacing:0">Institutionnels et collectivités</h3>
+            <p data-t="home.e3.p" style="color:var(--text-muted);font-size:.9375rem;margin-top:.75rem">Séance publique, cérémonie, assemblée. Un dossier lisible, des postes chiffrés ligne à ligne et une équipe habituée aux contraintes de marché public.</p>
+            <a href="#" data-t="home.e3.a" onClick="{{ goMe }}" style="display:inline-flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:1.5rem;font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--text);text-decoration:none" style-hover="text-decoration:underline">Notre méthode</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <sc-if value="{{ showChiffres }}" hint-placeholder-val="{{ true }}">
+    <section style="background:var(--ink-bg);color:var(--ink-text);padding:var(--spy) 0">
+      <div style="max-width:1600px;margin:0 auto;padding:0 var(--gut)">
+        <div style="display:grid;grid-template-columns:var(--cols-4);gap:calc(var(--gx) * 1.25)">
+          <div style="border-top:1px solid var(--ink-line);padding-top:1.25rem">
+            <p style="font-family:var(--fd);font-size:var(--num);font-weight:300;line-height:1;color:var(--mad)">60K+</p>
+            <p data-t="home.n1" style="font-size:.9375rem;color:var(--ink-muted);margin-top:.625rem">Partenaires à travers le monde</p>
+          </div>
+          <div style="border-top:1px solid var(--ink-line);padding-top:1.25rem">
+            <p style="font-family:var(--fd);font-size:var(--num);font-weight:300;line-height:1;color:var(--mad)">150+</p>
+            <p data-t="home.n2" style="font-size:.9375rem;color:var(--ink-muted);margin-top:.625rem">Événements produits par an</p>
+          </div>
+          <div style="border-top:1px solid var(--ink-line);padding-top:1.25rem">
+            <p style="font-family:var(--fd);font-size:var(--num);font-weight:300;line-height:1;color:var(--mad)">7</p>
+            <p data-t="home.n3" style="font-size:.9375rem;color:var(--ink-muted);margin-top:.625rem">Continents couverts</p>
+          </div>
+          <div style="border-top:1px solid var(--ink-line);padding-top:1.25rem">
+            <p style="font-family:var(--fd);font-size:var(--num);font-weight:300;line-height:1;color:var(--blue-300)">2012</p>
+            <p data-t="home.n4" style="font-size:.9375rem;color:var(--ink-muted);margin-top:.625rem">Régie et captation depuis treize ans</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    </sc-if>
+
+    <section style="background:var(--blue-800);color:#fff;padding:var(--spy) 0">
+      <div style="max-width:1600px;margin:0 auto;padding:0 var(--gut);display:grid;grid-template-columns:var(--cols-2);gap:calc(var(--gx) * 1.5);align-items:end">
+        <div>
+          <h2 data-t="band.h" style="font-size:var(--h2);text-wrap:pretty">Un brief, une réponse chiffrée en 48 heures.</h2>
+          <p data-t="band.p" style="color:rgba(255,255,255,.78);margin-top:1rem;max-width:52ch">Dites-nous la date, le lieu envisagé, le nombre de participants et ce qui doit rester après l'événement. Nous revenons avec un dispositif et un budget, pas avec un questionnaire.</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:.875rem">
+          <a href="#" data-t="cta.devis2" onClick="{{ goCo }}" style="display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.875rem 1.5rem;font-family:var(--fd);font-size:.875rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;background:#fff;border:1px solid #fff;color:#023B64;text-decoration:none;line-height:1;transition:transform .28s cubic-bezier(.2,.7,.3,1)" style-hover="transform:translateY(-2px)">Demander un devis</a>
+          <a href="tel:+33975699635" data-t="cta.tel" style="display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.875rem 1.5rem;font-family:var(--fd);font-size:.875rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;background:none;border:1px solid rgba(255,255,255,.4);color:#fff;text-decoration:none;line-height:1;transition:border-color .22s ease" style-hover="border-color:#fff">Nous appeler</a>
+        </div>
+      </div>
+    </section>
+  </div>
+  </sc-if>
+
+  <sc-if value="{{ isEv }}" hint-placeholder-val="{{ false }}">
+  <div data-screen-label="Événements">
+    <section style="background:var(--ink-bg);color:var(--ink-text);padding:calc(var(--spy) * 1.05) 0 var(--spy)">
+      <div style="max-width:1600px;margin:0 auto;padding:0 var(--gut)">
+        <p data-t="ev.over" style="font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--mad)">Types d'événements</p>
+        <h1 style="font-size:calc(var(--h1) * .82);margin-top:1.25rem;max-width:24ch;text-wrap:pretty"><span data-t="ev.h1a">Six formats, </span><span data-t="ev.h1b" style="color:var(--blue-300)">une seule chaîne de production.</span></h1>
+        <p data-t="ev.lede" style="font-size:1.125rem;color:var(--ink-muted);margin-top:1.5rem;max-width:62ch;text-wrap:pretty">Pour chacun, la même règle : Madeet tient l'organisation et le lieu, Pleine Image Live tient la scène, le son, l'image et le direct. Le devis est unique, la coordination aussi.</p>
+      </div>
+    </section>
+
+    <section style="background:var(--bg);padding:var(--spy) 0">
+      <div style="max-width:1600px;margin:0 auto;padding:0 var(--gut);display:flex;flex-direction:column;gap:0">
+        <article style="display:grid;grid-template-columns:var(--cols-2);gap:calc(var(--gx) * 1.5);padding:calc(var(--spy) * .55) 0;border-top:1px solid var(--line);transition:background-color .35s ease,box-shadow .35s ease" style-hover="background:var(--bg-alt);box-shadow:inset 3px 0 0 var(--mad)">
+          <div>
+            <h2 data-t="ev.t1.h" style="font-size:1.875rem;font-weight:400;letter-spacing:0">Convention et séminaire</h2>
+            <p data-t="ev.t1.p" style="color:var(--text-muted);margin-top:.875rem;max-width:52ch">De cinquante à mille cinq cents personnes. Une plénière qui doit s'entendre au dernier rang, des ateliers en parallèle, une soirée pour finir.</p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:.75rem">
+            <p data-t="ev.t1.m" style="padding-left:1rem;border-left:3px solid var(--mad);font-size:.9375rem"><strong style="font-weight:500">Madeet</strong> — lieu, hébergement, transferts, inscriptions, accueil, restauration, soirée.</p>
+            <p data-t="ev.t1.i" style="padding-left:1rem;border-left:3px solid var(--accent);font-size:.9375rem"><strong style="font-weight:500">Pleine Image Live</strong> — sonorisation de la plénière, micros HF, écran LED, lumière de scène, captation trois caméras, diffusion pour les absents.</p>
+          </div>
+        </article>
+        <article style="display:grid;grid-template-columns:var(--cols-2);gap:calc(var(--gx) * 1.5);padding:calc(var(--spy) * .55) 0;border-top:1px solid var(--line);transition:background-color .35s ease,box-shadow .35s ease" style-hover="background:var(--bg-alt);box-shadow:inset 3px 0 0 var(--mad)">
+          <div>
+            <h2 data-t="ev.t2.h" style="font-size:1.875rem;font-weight:400;letter-spacing:0">Congrès et salon professionnel</h2>
+            <p data-t="ev.t2.p" style="color:var(--text-muted);margin-top:.875rem;max-width:52ch">Plusieurs salles, un programme dense, des intervenants qui arrivent la veille. Le direct et l'archive comptent autant que la salle.</p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:.75rem">
+            <p data-t="ev.t2.m" style="padding-left:1rem;border-left:3px solid var(--mad);font-size:.9375rem"><strong style="font-weight:500">Madeet</strong> — parc des expositions, stands, badges, gestion des exposants et des visiteurs.</p>
+            <p data-t="ev.t2.i" style="padding-left:1rem;border-left:3px solid var(--accent);font-size:.9375rem"><strong style="font-weight:500">Pleine Image Live</strong> — une régie par salle, captation simultanée, streaming multiplateforme, replays livrés le lendemain.</p>
+          </div>
+        </article>
+        <article style="display:grid;grid-template-columns:var(--cols-2);gap:calc(var(--gx) * 1.5);padding:calc(var(--spy) * .55) 0;border-top:1px solid var(--line);transition:background-color .35s ease,box-shadow .35s ease" style-hover="background:var(--bg-alt);box-shadow:inset 3px 0 0 var(--mad)">
+          <div>
+            <h2 data-t="ev.t3.h" style="font-size:1.875rem;font-weight:400;letter-spacing:0">Assemblée générale et séance publique</h2>
+            <p data-t="ev.t3.p" style="color:var(--text-muted);margin-top:.875rem;max-width:52ch">Un cadre réglementaire, un ordre du jour, des votes. Rien ne peut tomber en panne, et tout doit être traçable.</p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:.75rem">
+            <p data-t="ev.t3.m" style="padding-left:1rem;border-left:3px solid var(--mad);font-size:.9375rem"><strong style="font-weight:500">Madeet</strong> — convocations, émargement, accueil des actionnaires ou des administrés, plan de salle.</p>
+            <p data-t="ev.t3.i" style="padding-left:1rem;border-left:3px solid var(--accent);font-size:.9375rem"><strong style="font-weight:500">Pleine Image Live</strong> — sonorisation redondée, micros de tribune et de salle, vote à main levée filmé, enregistrement intégral horodaté.</p>
+          </div>
+        </article>
+        <article style="display:grid;grid-template-columns:var(--cols-2);gap:calc(var(--gx) * 1.5);padding:calc(var(--spy) * .55) 0;border-top:1px solid var(--line);transition:background-color .35s ease,box-shadow .35s ease" style-hover="background:var(--bg-alt);box-shadow:inset 3px 0 0 var(--mad)">
+          <div>
+            <h2 data-t="ev.t4.h" style="font-size:1.875rem;font-weight:400;letter-spacing:0">Lancement produit</h2>
+            <p data-t="ev.t4.p" style="color:var(--text-muted);margin-top:.875rem;max-width:52ch">Une heure de scène, six mois de préparation. L'objet doit être vu, et les images doivent servir longtemps après.</p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:.75rem">
+            <p data-t="ev.t4.m" style="padding-left:1rem;border-left:3px solid var(--mad);font-size:.9375rem"><strong style="font-weight:500">Madeet</strong> — lieu atypique, scénographie, invitations presse et influenceurs, protocole.</p>
+            <p data-t="ev.t4.i" style="padding-left:1rem;border-left:3px solid var(--accent);font-size:.9375rem"><strong style="font-weight:500">Pleine Image Live</strong> — création lumière, mur d'images, incrustation en direct, tournage produit en studio en amont, montage et habillage.</p>
+          </div>
+        </article>
+        <article style="display:grid;grid-template-columns:var(--cols-2);gap:calc(var(--gx) * 1.5);padding:calc(var(--spy) * .55) 0;border-top:1px solid var(--line);transition:background-color .35s ease,box-shadow .35s ease" style-hover="background:var(--bg-alt);box-shadow:inset 3px 0 0 var(--mad)">
+          <div>
+            <h2 data-t="ev.t5.h" style="font-size:1.875rem;font-weight:400;letter-spacing:0">Roadshow international</h2>
+            <p data-t="ev.t5.p" style="color:var(--text-muted);margin-top:.875rem;max-width:52ch">Le même contenu, cinq villes, trois fuseaux. Ce qui doit être identique, c'est le niveau de rendu.</p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:.75rem">
+            <p data-t="ev.t5.m" style="padding-left:1rem;border-left:3px solid var(--mad);font-size:.9375rem"><strong style="font-weight:500">Madeet</strong> — réseau de partenaires locaux sur sept continents, lieux, visas, logistique de tournée.</p>
+            <p data-t="ev.t5.i" style="padding-left:1rem;border-left:3px solid var(--accent);font-size:.9375rem"><strong style="font-weight:500">Pleine Image Live</strong> — cahier technique reproductible, direction technique itinérante, matériel local qualifié en amont.</p>
+          </div>
+        </article>
+        <article style="display:grid;grid-template-columns:var(--cols-2);gap:calc(var(--gx) * 1.5);padding:calc(var(--spy) * .55) 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);transition:background-color .35s ease,box-shadow .35s ease" style-hover="background:var(--bg-alt);box-shadow:inset 3px 0 0 var(--mad)">
+          <div>
+            <h2 data-t="ev.t6.h" style="font-size:1.875rem;font-weight:400;letter-spacing:0">Événement hybride et distanciel</h2>
+            <p data-t="ev.t6.p" style="color:var(--text-muted);margin-top:.875rem;max-width:52ch">Cent personnes dans la salle, trois mille derrière un écran. Les deux publics doivent avoir la même soirée.</p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:.75rem">
+            <p data-t="ev.t6.m" style="padding-left:1rem;border-left:3px solid var(--mad);font-size:.9375rem"><strong style="font-weight:500">Madeet</strong> — plateforme d'inscription, gestion des accès, animation des interactions à distance.</p>
+            <p data-t="ev.t6.i" style="padding-left:1rem;border-left:3px solid var(--accent);font-size:.9375rem"><strong style="font-weight:500">Pleine Image Live</strong> — régie de mélange, habillage et titrages en direct, duplex, streaming redondé, replay monté.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section style="background:var(--bg-alt);padding:calc(var(--spy) * .8) 0">
+      <div style="max-width:1600px;margin:0 auto;padding:0 var(--gut);display:flex;flex-wrap:wrap;gap:1.5rem;align-items:center;justify-content:space-between">
+        <p data-t="ev.foot" style="font-size:1.125rem;max-width:44ch;text-wrap:pretty">Votre format n'est pas dans la liste ? Il rentre probablement quand même.</p>
+        <a href="#" data-t="cta.devis3" onClick="{{ goCo }}" style="display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.875rem 1.5rem;font-family:var(--fd);font-size:.875rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;background:var(--accent);border:1px solid var(--accent);color:#fff;text-decoration:none;line-height:1;transition:background-color .22s ease" style-hover="background:var(--accent-hover)">Demander un devis</a>
+      </div>
+    </section>
+  </div>
+  </sc-if>
+
+  <sc-if value="{{ isDi }}" hint-placeholder-val="{{ false }}">
+  <div data-screen-label="Dispositifs">
+    <section style="background:var(--ink-bg);color:var(--ink-text);padding:calc(var(--spy) * 1.05) 0 var(--spy)">
+      <div style="max-width:1600px;margin:0 auto;padding:0 var(--gut)">
+        <p data-t="di.over" style="font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--blue-300)">Dispositifs techniques</p>
+        <h1 style="font-size:calc(var(--h1) * .82);margin-top:1.25rem;max-width:22ch;text-wrap:pretty"><span data-t="di.h1a">Son, lumière, écrans, direct : </span><span data-t="di.h1b" style="color:var(--blue-300)">une seule équipe.</span></h1>
+        <p data-t="di.lede" style="font-size:1.125rem;color:var(--ink-muted);margin-top:1.5rem;max-width:62ch;text-wrap:pretty">Tout ce qui suit se commande dans l'offre commune, ou seul, en prestation technique pour votre propre événement. Le parc est à nous, les équipes aussi.</p>
+      </div>
+    </section>
+
+    <section style="background:var(--bg);padding:var(--spy) 0">
+      <div style="max-width:1600px;margin:0 auto;padding:0 var(--gut);display:grid;grid-template-columns:var(--cols-3);gap:calc(var(--gx) * 1.5) calc(var(--gx) * 1.5)">
+        <article style="padding-top:1rem;background-image:linear-gradient(var(--accent),var(--accent));background-repeat:no-repeat;background-position:0 0;background-size:40px 3px;transition:background-size .45s cubic-bezier(.2,.7,.3,1)" style-hover="background-size:100% 3px">
+          <h2 data-t="di.b1.h" style="font-size:1.625rem;font-weight:400;letter-spacing:0;margin-top:1rem">Captation multicaméra</h2>
+          <p data-t="di.b1.p" style="color:var(--text-muted);font-size:.9375rem;margin-top:.625rem;max-width:44ch">De une à huit caméras, cadreurs ou têtes robotisées, mélange en régie, incrustations et titrages envoyés en direct sur écran et vers le flux.</p>
+        </article>
+        <article style="padding-top:1rem;background-image:linear-gradient(var(--accent),var(--accent));background-repeat:no-repeat;background-position:0 0;background-size:40px 3px;transition:background-size .45s cubic-bezier(.2,.7,.3,1)" style-hover="background-size:100% 3px">
+          <h2 data-t="di.b2.h" style="font-size:1.625rem;font-weight:400;letter-spacing:0;margin-top:1rem">Diffusion en direct</h2>
+          <p data-t="di.b2.p" style="color:var(--text-muted);font-size:.9375rem;margin-top:.625rem;max-width:44ch">Streaming multiplateforme, lien redondé, page privée ou plateforme du client, duplex avec un intervenant distant, replay monté après l'événement.</p>
+        </article>
+        <article style="padding-top:1rem;background-image:linear-gradient(var(--accent),var(--accent));background-repeat:no-repeat;background-position:0 0;background-size:40px 3px;transition:background-size .45s cubic-bezier(.2,.7,.3,1)" style-hover="background-size:100% 3px">
+          <h2 data-t="di.b3.h" style="font-size:1.625rem;font-weight:400;letter-spacing:0;margin-top:1rem">Son</h2>
+          <p data-t="di.b3.p" style="color:var(--text-muted);font-size:.9375rem;margin-top:.625rem;max-width:44ch">Sonorisation de salle, de conférence et de concert, micros HF pour les intervenants, prise de son de salle, mixage en régie et enregistrement des séances.</p>
+        </article>
+        <article style="padding-top:1rem;background-image:linear-gradient(var(--accent),var(--accent));background-repeat:no-repeat;background-position:0 0;background-size:40px 3px;transition:background-size .45s cubic-bezier(.2,.7,.3,1)" style-hover="background-size:100% 3px">
+          <h2 data-t="di.b4.h" style="font-size:1.625rem;font-weight:400;letter-spacing:0;margin-top:1rem">Lumière</h2>
+          <p data-t="di.b4.p" style="color:var(--text-muted);font-size:.9375rem;margin-top:.625rem;max-width:44ch">Création lumière événementielle, lumière de plateau et de scène, conduite en direct, éclairage adapté à la captation et non à l'œil seul.</p>
+        </article>
+        <article style="padding-top:1rem;background-image:linear-gradient(var(--accent),var(--accent));background-repeat:no-repeat;background-position:0 0;background-size:40px 3px;transition:background-size .45s cubic-bezier(.2,.7,.3,1)" style-hover="background-size:100% 3px">
+          <h2 data-t="di.b5.h" style="font-size:1.625rem;font-weight:400;letter-spacing:0;margin-top:1rem">Écrans et projection</h2>
+          <p data-t="di.b5.p" style="color:var(--text-muted);font-size:.9375rem;margin-top:.625rem;max-width:44ch">Écrans LED et murs d'images, vidéoprojection, retransmission sur écrans de renvoi, régie vidéo et diffusion des supports des intervenants.</p>
+        </article>
+        <article style="padding-top:1rem;background-image:linear-gradient(var(--accent),var(--accent));background-repeat:no-repeat;background-position:0 0;background-size:40px 3px;transition:background-size .45s cubic-bezier(.2,.7,.3,1)" style-hover="background-size:100% 3px">
+          <h2 data-t="di.b6.h" style="font-size:1.625rem;font-weight:400;letter-spacing:0;margin-top:1rem">Régie générale</h2>
+          <p data-t="di.b6.p" style="color:var(--text-muted);font-size:.9375rem;margin-top:.625rem;max-width:44ch">Bureau d'étude en amont, direction technique sur site du montage au démontage, conduite, coordination des prestataires et interface avec le lieu.</p>
+        </article>
+      </div>
+    </section>
+
+    <section style="background:var(--ink-bg);color:var(--ink-text);padding:var(--spy) 0">
+      <div style="max-width:1600px;margin:0 auto;padding:0 var(--gut);display:grid;grid-template-columns:var(--cols-hero);gap:calc(var(--gx) * 1.6);align-items:center">
+        <div>
+          <p data-t="di.studio.over" style="font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--ink-muted)">Un plateau à nous, à la Plaine Saint-Denis</p>
+          <h2 style="font-size:var(--h2);margin-top:1.125rem;max-width:24ch;text-wrap:pretty"><span data-t="di.studio.ha">300 m² et six grills </span><span data-t="di.studio.hb" style="color:var(--blue-300)">motorisés.</span></h2>
+          <p data-t="di.studio.p" style="color:var(--ink-muted);margin-top:1.25rem;max-width:54ch;text-wrap:pretty">Un plateau de tournage de 300 m² à cinq cents mètres du métro Front Populaire : cyclo blanc, six grills motorisés indépendants, décors construits sur mesure, studio insonorisé. On y tourne les prises de parole des dirigeants avant l'événement, on y installe des émissions en direct, et le studio podcast du groupe prolonge le sujet après.</p>
+          <ul style="display:flex;flex-direction:column;margin-top:1.75rem;max-width:54ch">
+            <li data-t="di.studio.l1" style="padding:.75rem 0;border-top:1px solid var(--ink-line);color:var(--ink-muted);font-size:.9375rem">Cyclo blanc, repeint en fond vert à la demande</li>
+            <li data-t="di.studio.l2" style="padding:.75rem 0;border-top:1px solid var(--ink-line);color:var(--ink-muted);font-size:.9375rem">Loge HMC, régie bar, fibre optique, accès camion</li>
+            <li data-t="di.studio.l3" style="padding:.75rem 0;border-top:1px solid var(--ink-line);border-bottom:1px solid var(--ink-line);color:var(--ink-muted);font-size:.9375rem">Montage, habillage et post-production dans le même groupe</li>
+          </ul>
+        </div>
+        <figure style="margin:0">
+          <img src="assets/photos/tournage-grills.avif" alt="Deux grills motorisés descendus devant le cyclo blanc du plateau de 300 m²" loading="lazy" style="width:100%;aspect-ratio:var(--hero-ar);height:auto;object-fit:cover">
+        </figure>
+      </div>
+      <div style="max-width:1600px;margin:0 auto;padding:calc(var(--spy) * .7) var(--gut) 0">
+        <div style="display:grid;grid-template-columns:var(--cols-4);gap:calc(var(--gx) * 1.25)">
+          <div style="border-top:1px solid var(--ink-line);padding-top:1.125rem">
+            <p style="font-family:var(--fd);font-size:var(--num);font-weight:300;line-height:1;color:var(--blue-300)">300 m²</p>
+            <p data-t="di.studio.s1" style="font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--ink-muted);margin-top:.5rem">Surface de plateau</p>
+          </div>
+          <div style="border-top:1px solid var(--ink-line);padding-top:1.125rem">
+            <p style="font-family:var(--fd);font-size:var(--num);font-weight:300;line-height:1">6</p>
+            <p data-t="di.studio.s2" style="font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--ink-muted);margin-top:.5rem">Grills motorisés indépendants</p>
+          </div>
+          <div style="border-top:1px solid var(--ink-line);padding-top:1.125rem">
+            <p style="font-family:var(--fd);font-size:var(--num);font-weight:300;line-height:1">500 m</p>
+            <p data-t="di.studio.s3" style="font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--ink-muted);margin-top:.5rem">Du métro Front Populaire</p>
+          </div>
+          <div style="border-top:1px solid var(--ink-line);padding-top:1.125rem">
+            <p style="font-family:var(--fd);font-size:var(--num);font-weight:300;line-height:1">100 €</p>
+            <p data-t="di.studio.s4" style="font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--ink-muted);margin-top:.5rem">L'heure au studio podcast</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="background:var(--bg);padding:var(--spy) 0">
+      <div style="max-width:1600px;margin:0 auto;padding:0 var(--gut)">
+        <div style="display:grid;grid-template-columns:var(--cols-3);gap:calc(var(--gx) * 1.25)">
+          <figure style="margin:0;overflow:hidden">
+            <img src="assets/photos/regie-mur-led.jpg" alt="Mur d'images LED installé en fond de scène" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.3,1)" style-hover="transform:scale(1.04)">
+            <figcaption data-t="di.f1" style="font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--text-subtle);margin-top:.75rem">Mur LED, fond de scène</figcaption>
+          </figure>
+          <figure style="margin:0;overflow:hidden">
+            <img src="assets/photos/live-crew.jpg" alt="Équipe technique en régie pendant un direct" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.3,1)" style-hover="transform:scale(1.04)">
+            <figcaption data-t="di.f2" style="font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--text-subtle);margin-top:.75rem">Régie multicaméra, en direct</figcaption>
+          </figure>
+          <figure style="margin:0;overflow:hidden">
+            <img src="assets/photos/tournage-cyclo.avif" alt="Le cyclo blanc vu du sol, grills et coursive au plafond" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.3,1)" style-hover="transform:scale(1.04)">
+            <figcaption data-t="di.f3" style="font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--text-subtle);margin-top:.75rem">Cyclo blanc, plateau de 300 m²</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </div>
+  </sc-if>
+
+  <sc-if value="{{ isMe }}" hint-placeholder-val="{{ false }}">
+  <div data-screen-label="Méthode">
+    <section style="background:var(--ink-bg);color:var(--ink-text);padding:calc(var(--spy) * 1.05) 0 var(--spy)">
+      <div style="max-width:1600px;margin:0 auto;padding:0 var(--gut)">
+        <p data-t="me.over" style="font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--mad)">Méthode</p>
+        <h1 style="font-size:calc(var(--h1) * .82);margin-top:1.25rem;max-width:22ch;text-wrap:pretty"><span data-t="me.h1a">Un seul contrat, </span><span data-t="me.h1b" style="color:var(--mad)">deux responsabilités claires.</span></h1>
+        <p data-t="me.lede" style="font-size:1.125rem;color:var(--ink-muted);margin-top:1.5rem;max-width:62ch;text-wrap:pretty">L'intérêt d'une offre commune n'est pas d'être plus grosse, mais d'enlever les zones grises entre l'organisateur et le technicien. Voici où elles se trouvaient, et comment nous les avons fermées.</p>
+      </div>
+    </section>
+
+    <section style="background:var(--bg);padding:var(--spy) 0">
+      <div style="max-width:1600px;margin:0 auto;padding:0 var(--gut);display:flex;flex-direction:column">
+        <article style="display:grid;grid-template-columns:var(--cols-hero);gap:calc(var(--gx) * 1.5);padding:calc(var(--spy) * .5) 0;border-top:1px solid var(--line);transition:background-color .3s ease,padding-left .35s cubic-bezier(.2,.7,.3,1)" style-hover="background:var(--bg-alt);padding-left:1.25rem">
+          <div style="display:flex;gap:1.25rem;align-items:baseline">
+            <p style="font-family:var(--fd);font-size:2rem;font-weight:300;color:var(--mad);line-height:1">01</p>
+            <h2 data-t="me.s1.h" style="font-size:1.75rem;font-weight:400;letter-spacing:0">Brief commun</h2>
+          </div>
+          <p data-t="me.s1.p" style="color:var(--text-muted);max-width:60ch">Un seul rendez-vous, les deux métiers autour de la table. L'organisation et la technique s'écoutent avant que le lieu ne soit signé — c'est là que l'essentiel des mauvaises surprises se joue : hauteur sous plafond, puissance électrique, accès camion, acoustique.</p>
+        </article>
+        <article style="display:grid;grid-template-columns:var(--cols-hero);gap:calc(var(--gx) * 1.5);padding:calc(var(--spy) * .5) 0;border-top:1px solid var(--line);transition:background-color .3s ease,padding-left .35s cubic-bezier(.2,.7,.3,1)" style-hover="background:var(--bg-alt);padding-left:1.25rem">
+          <div style="display:flex;gap:1.25rem;align-items:baseline">
+            <p style="font-family:var(--fd);font-size:2rem;font-weight:300;color:var(--mad);line-height:1">02</p>
+            <h2 data-t="me.s2.h" style="font-size:1.75rem;font-weight:400;letter-spacing:0">Devis unique, postes séparés</h2>
+          </div>
+          <p data-t="me.s2.p" style="color:var(--text-muted);max-width:60ch">Une facture, mais chaque ligne reste lisible : ce qui relève du lieu et de la logistique, ce qui relève de la technique, ce qui relève des livrables. Vous pouvez arbitrer un poste sans renégocier l'ensemble.</p>
+        </article>
+        <article style="display:grid;grid-template-columns:var(--cols-hero);gap:calc(var(--gx) * 1.5);padding:calc(var(--spy) * .5) 0;border-top:1px solid var(--line);transition:background-color .3s ease,padding-left .35s cubic-bezier(.2,.7,.3,1)" style-hover="background:var(--bg-alt);padding-left:1.25rem">
+          <div style="display:flex;gap:1.25rem;align-items:baseline">
+            <p style="font-family:var(--fd);font-size:2rem;font-weight:300;color:var(--accent);line-height:1">03</p>
+            <h2 data-t="me.s3.h" style="font-size:1.75rem;font-weight:400;letter-spacing:0">Repérage et cahier technique</h2>
+          </div>
+          <p data-t="me.s3.p" style="color:var(--text-muted);max-width:60ch">Visite du lieu par la direction technique, plan d'implantation, conduite minutée, liste de matériel. Le document circule chez le client, chez le lieu et chez les intervenants : tout le monde travaille sur la même version.</p>
+        </article>
+        <article style="display:grid;grid-template-columns:var(--cols-hero);gap:calc(var(--gx) * 1.5);padding:calc(var(--spy) * .5) 0;border-top:1px solid var(--line);transition:background-color .3s ease,padding-left .35s cubic-bezier(.2,.7,.3,1)" style-hover="background:var(--bg-alt);padding-left:1.25rem">
+          <div style="display:flex;gap:1.25rem;align-items:baseline">
+            <p style="font-family:var(--fd);font-size:2rem;font-weight:300;color:var(--accent);line-height:1">04</p>
+            <h2 data-t="me.s4.h" style="font-size:1.75rem;font-weight:400;letter-spacing:0">Jour J, deux régies, un interlocuteur</h2>
+          </div>
+          <p data-t="me.s4.p" style="color:var(--text-muted);max-width:60ch">La régie générale de l'événement et la régie technique sont dans la même salle, sur les mêmes ordres. Côté client, une seule personne à appeler, du montage au démontage.</p>
+        </article>
+        <article style="display:grid;grid-template-columns:var(--cols-hero);gap:calc(var(--gx) * 1.5);padding:calc(var(--spy) * .5) 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);transition:background-color .3s ease,padding-left .35s cubic-bezier(.2,.7,.3,1)" style-hover="background:var(--bg-alt);padding-left:1.25rem">
+          <div style="display:flex;gap:1.25rem;align-items:baseline">
+            <p style="font-family:var(--fd);font-size:2rem;font-weight:300;color:var(--text);line-height:1">05</p>
+            <h2 data-t="me.s5.h" style="font-size:1.75rem;font-weight:400;letter-spacing:0">Ce qui reste après</h2>
+          </div>
+          <p data-t="me.s5.p" style="color:var(--text-muted);max-width:60ch">Replay des séances, film de restitution, extraits pour les réseaux, podcast tiré des interventions. Le montage se fait dans nos murs, ce qui raccourcit le délai de livraison et évite un troisième prestataire.</p>
+        </article>
+      </div>
+    </section>
+
+    <section style="background:var(--bg-alt);padding:var(--spy) 0">
+      <div style="max-width:1600px;margin:0 auto;padding:0 var(--gut)">
+        <h2 data-t="me.qui.h" style="font-size:var(--h2);max-width:24ch;text-wrap:pretty">Qui signe avec vous.</h2>
+        <div style="display:grid;grid-template-columns:var(--cols-2);gap:calc(var(--gx) * 1.5);margin-top:calc(var(--spy) * .6)">
+          <div>
+            <img src="assets/madeet-wordmark.png" alt="Madeet" style="height:34px;width:auto">
+            <p data-t="me.qui.mad" style="color:var(--text-muted);margin-top:1.25rem;max-width:50ch">Agence événementielle B2B et B2C internationale, adossée à ReachGlobal Holding. Réseau de partenaires et de lieux sur sept continents, cent cinquante événements par an, une équipe orientée développement durable.</p>
+          </div>
+          <div style="border-left:var(--split-bl);padding-left:var(--split-pl)">
+            <p style="font-family:var(--fd);font-size:1.375rem;font-weight:400;letter-spacing:.14em;text-transform:uppercase;line-height:1">Pleine Image <span style="color:var(--accent);font-weight:600">Live</span></p>
+            <p data-t="me.qui.pi" style="color:var(--text-muted);margin-top:1.25rem;max-width:50ch">Pôle live du groupe Pleine Image, à Saint-Denis depuis 2012. Régie technique, captation et direct, avec la production et la post-production du groupe dans le même bâtiment : Prod, Loc et Post.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+  </sc-if>
+
+  <sc-if value="{{ isRe }}" hint-placeholder-val="{{ false }}">
+  <div data-screen-label="Références">
+    <section style="background:var(--ink-bg);color:var(--ink-text);padding:calc(var(--spy) * 1.05) 0 var(--spy)">
+      <div style="max-width:1600px;margin:0 auto;padding:0 var(--gut)">
+        <p data-t="re.over" style="font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--mad)">Références</p>
+        <h1 style="font-size:calc(var(--h1) * .82);margin-top:1.25rem;max-width:22ch;text-wrap:pretty"><span data-t="re.h1a">Ce que nous avons déjà </span><span data-t="re.h1b" style="color:var(--blue-300)">monté, éclairé et diffusé.</span></h1>
+        <div style="display:grid;grid-template-columns:var(--cols-4);gap:calc(var(--gx) * 1.25);margin-top:calc(var(--spy) * .8)">
+          <div style="border-top:1px solid var(--ink-line);padding-top:1.25rem">
+            <p style="font-family:var(--fd);font-size:var(--num);font-weight:300;line-height:1;color:var(--mad)">60K+</p>
+            <p data-t="re.n1" style="font-size:.9375rem;color:var(--ink-muted);margin-top:.625rem">Partenaires dans le monde</p>
+          </div>
+          <div style="border-top:1px solid var(--ink-line);padding-top:1.25rem">
+            <p style="font-family:var(--fd);font-size:var(--num);font-weight:300;line-height:1;color:var(--mad)">150+</p>
+            <p data-t="re.n2" style="font-size:.9375rem;color:var(--ink-muted);margin-top:.625rem">Événements par an</p>
+          </div>
+          <div style="border-top:1px solid var(--ink-line);padding-top:1.25rem">
+            <p style="font-family:var(--fd);font-size:var(--num);font-weight:300;line-height:1;color:var(--mad)">7</p>
+            <p data-t="re.n3" style="font-size:.9375rem;color:var(--ink-muted);margin-top:.625rem">Continents couverts</p>
+          </div>
+          <div style="border-top:1px solid var(--ink-line);padding-top:1.25rem">
+            <p style="font-family:var(--fd);font-size:var(--num);font-weight:300;line-height:1;color:var(--blue-300)">2012</p>
+            <p data-t="re.n4" style="font-size:.9375rem;color:var(--ink-muted);margin-top:.625rem">Année de création du pôle live</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="background:var(--bg);padding:var(--spy) 0">
+      <div style="max-width:1600px;margin:0 auto;padding:0 var(--gut)">
+        <p data-t="re.cas.over" style="font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--text-subtle)">Trois dispositifs, en clair</p>
+        <div style="display:grid;grid-template-columns:var(--cols-3);gap:calc(var(--gx) * 1.5);margin-top:calc(var(--spy) * .55)">
+          <article>
+            <div style="overflow:hidden">
+            <img src="assets/photos/regie-conference-atrium.jpg" alt="Conférence en atrium, régie en fond de salle" loading="lazy" style="width:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.3,1)" style-hover="transform:scale(1.05)">
+            </div>
+            <h3 data-t="re.c1.h" style="font-size:1.5rem;font-weight:400;letter-spacing:0;margin-top:1.125rem">Convention annuelle, 900 personnes</h3>
+            <p data-t="re.c1.p" style="color:var(--text-muted);font-size:.9375rem;margin-top:.625rem;max-width:44ch">Plénière sonorisée, mur LED de dix mètres, quatre caméras, diffusion en direct vers les filiales étrangères et film de restitution livré en cinq jours.</p>
+          </article>
+          <article>
+            <div style="overflow:hidden">
+            <img src="assets/photos/regie-concert.jpg" alt="Scène de concert éclairée pendant une soirée d'événement" loading="lazy" style="width:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.3,1)" style-hover="transform:scale(1.05)">
+            </div>
+            <h3 data-t="re.c2.h" style="font-size:1.5rem;font-weight:400;letter-spacing:0;margin-top:1.125rem">Soirée de clôture et remise de prix</h3>
+            <p data-t="re.c2.p" style="color:var(--text-muted);font-size:.9375rem;margin-top:.625rem;max-width:44ch">Création lumière, sonorisation de concert, régie de mélange pour l'écran de scène, captation des lauréats et extraits réseaux le lendemain matin.</p>
+          </article>
+          <article>
+            <div style="overflow:hidden">
+            <img src="assets/photos/itw-plateau.jpg" alt="Interview filmée sur un plateau" loading="lazy" style="width:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.3,1)" style-hover="transform:scale(1.05)">
+            </div>
+            <h3 data-t="re.c3.h" style="font-size:1.5rem;font-weight:400;letter-spacing:0;margin-top:1.125rem">Roadshow, cinq villes, un cahier technique</h3>
+            <p data-t="re.c3.p" style="color:var(--text-muted);font-size:.9375rem;margin-top:.625rem;max-width:44ch">Même implantation reproduite à l'identique par les partenaires locaux, direction technique itinérante, prises de parole tournées en studio en amont.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section style="background:var(--bg-alt);padding:var(--spy) 0">
+      <div style="max-width:1600px;margin:0 auto;padding:0 var(--gut)">
+        <h2 data-t="re.geo.h" style="font-size:var(--h2);max-width:26ch;text-wrap:pretty">Où nous intervenons.</h2>
+        <div style="display:grid;grid-template-columns:var(--cols-3);gap:calc(var(--gx) * 1.25);margin-top:calc(var(--spy) * .6)">
+          <div>
+            <h3 data-t="re.g1.h" style="font-size:1.375rem;font-weight:400;letter-spacing:0">Grand Paris et France</h3>
+            <p data-t="re.g1.p" style="color:var(--text-muted);font-size:.9375rem;margin-top:.625rem">Équipes et parc matériel au départ de Saint-Denis. Intervention en région avec la même équipe, pas un sous-traitant local.</p>
+          </div>
+          <div>
+            <h3 data-t="re.g2.h" style="font-size:1.375rem;font-weight:400;letter-spacing:0">Europe</h3>
+            <p data-t="re.g2.p" style="color:var(--text-muted);font-size:.9375rem;margin-top:.625rem">Direction technique française, matériel loué et qualifié sur place, cahier technique traduit et validé avant le montage.</p>
+          </div>
+          <div>
+            <h3 data-t="re.g3.h" style="font-size:1.375rem;font-weight:400;letter-spacing:0">International</h3>
+            <p data-t="re.g3.p" style="color:var(--text-muted);font-size:.9375rem;margin-top:.625rem">Réseau Madeet sur sept continents : lieux, partenaires, prestataires et logistique déjà éprouvés dans les grandes destinations d'affaires.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+  </sc-if>
+
+  <sc-if value="{{ isCo }}" hint-placeholder-val="{{ false }}">
+  <div data-screen-label="Devis">
+    <section style="background:var(--ink-bg);color:var(--ink-text);padding:calc(var(--spy) * .95) 0 calc(var(--spy) * .8)">
+      <div style="max-width:1600px;margin:0 auto;padding:0 var(--gut)">
+        <p data-t="co.over" style="font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--mad)">Demander un devis</p>
+        <h1 style="font-size:calc(var(--h1) * .72);margin-top:1.25rem;max-width:24ch;text-wrap:pretty"><span data-t="co.h1a">Construisez votre dispositif, </span><span data-t="co.h1b" style="color:var(--blue-300)">nous le chiffrons.</span></h1>
+        <p data-t="co.lede" style="font-size:1.0625rem;color:var(--ink-muted);margin-top:1.25rem;max-width:56ch;text-wrap:pretty">Quatre écrans, deux minutes. Plus le brief est précis, plus le chiffrage qui revient est ferme — la jauge de droite vous dit ce qu'il manque.</p>
+      </div>
+    </section>
+
+    <section style="background:var(--bg);padding:var(--spy) 0">
+      <div style="max-width:1600px;margin:0 auto;padding:0 var(--gut);display:grid;grid-template-columns:var(--cols-form);gap:calc(var(--gx) * 2);align-items:start">
+
+        <div>
+          <div style="display:var(--score-top-d);position:sticky;top:var(--header-off);z-index:15;flex-direction:column;gap:.75rem;background:var(--bg);border-top:1px solid var(--text);border-bottom:1px solid var(--line);padding:.875rem 0;margin-bottom:2rem">
+            <div style="display:flex;align-items:baseline;justify-content:space-between;gap:1rem">
+              <span style="font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--text-subtle)">{{ scTitle }}</span>
+              <span style="font-family:var(--fd);font-weight:300;font-size:2rem;line-height:1;font-variant-numeric:tabular-nums;color:{{ scColor }};transition:color .35s ease">{{ scPct }}</span>
+            </div>
+            <div style="display:grid;grid-template-columns:{{ barCols }};gap:.75rem">
+              <sc-for list="{{ bars }}" as="b" hint-placeholder-count="3">
+                <div style="display:grid;grid-template-columns:{{ b.cols }};gap:3px">
+                  <sc-for list="{{ b.segs }}" as="s" hint-placeholder-count="5"><span style="height:7px;background:{{ s.c }};transition:background-color .3s ease"></span></sc-for>
+                </div>
+              </sc-for>
+            </div>
+          </div>
+
+          <div style="display:flex;gap:.75rem;border-bottom:1px solid var(--line)">
+            <sc-for list="{{ stepTabs }}" as="t" hint-placeholder-count="4">
+              <div style="flex:1;padding-bottom:.75rem;border-bottom:2px solid {{ t.col }};display:flex;gap:.5rem;align-items:baseline;transition:border-bottom-color .3s ease">
+                <span style="font-family:var(--fd);font-weight:300;font-size:1.25rem;line-height:1;font-variant-numeric:tabular-nums;color:{{ t.col }}">{{ t.num }}</span>
+                <span style="font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:var(--step-labels);color:{{ t.txt }}">{{ t.label }}</span>
+              </div>
+            </sc-for>
+          </div>
+
+          <sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
+            <div role="status" style="border-left:3px solid var(--mad);background:var(--mad-050);padding:1.75rem;margin-top:2rem">
+              <h2 style="font-size:calc(var(--h2) * .8)">{{ okTitle }}</h2>
+              <p style="color:var(--text-muted);font-size:.9375rem;margin-top:.75rem;max-width:52ch">{{ okBody }}</p>
+              <dl style="margin-top:1.5rem;display:grid;grid-template-columns:auto 1fr;gap:.625rem 1.5rem;font-size:.9375rem">
+                <sc-for list="{{ recap }}" as="r" hint-placeholder-count="4">
+                  <dt style="font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--text-subtle)">{{ r.k }}</dt>
+                  <dd style="margin:0">{{ r.v }}</dd>
+                </sc-for>
+              </dl>
+              <button type="button" onClick="{{ resetForm }}" style="margin-top:1.75rem;background:none;border:1px solid var(--line-strong);cursor:pointer;min-height:44px;padding:.75rem 1.25rem;font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--text)" style-hover="border-color:var(--text)">{{ okAgain }}</button>
+            </div>
+          </sc-if>
+
+          <sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}">
+          <form onSubmit="{{ submit }}" style="display:grid;gap:1.75rem;margin-top:2rem">
+
+            <sc-if value="{{ atEvent }}" hint-placeholder-val="{{ true }}">
+            <div style="display:grid;gap:1.75rem">
+              <div>
+                <p style="font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--text-muted);margin-bottom:.75rem">{{ lMode }}</p>
+                <div style="display:flex;flex-wrap:wrap;gap:.625rem">
+                  <sc-for list="{{ modes }}" as="m" hint-placeholder-count="3">
+                    <button type="button" onClick="{{ m.on }}" aria-pressed="{{ m.active }}" style="min-height:46px;padding:.6875rem 1.125rem;cursor:pointer;font-family:var(--fd);font-size:.875rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;background:{{ m.bg }};border:1px solid {{ m.bd }};color:{{ m.fg }};transition:background-color .2s ease,border-color .2s ease,color .2s ease">{{ m.label }}</button>
+                  </sc-for>
+                </div>
+                <p style="font-size:.9375rem;color:var(--text-muted);margin-top:.75rem;max-width:52ch">{{ modeHint }}</p>
+              </div>
+              <div>
+                <label style="display:block;font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--text-muted);margin-bottom:.5rem">{{ lType }}</label>
+                <select value="{{ vEvt }}" onChange="{{ onEvt }}" style="width:100%;background:var(--bg);border:1px solid var(--line-strong);color:var(--text);padding:.875rem 1rem;font-family:var(--fb);font-size:1.0625rem;min-height:48px">
+                  <sc-for list="{{ evtOpts }}" as="o" hint-placeholder-count="7"><option value="{{ o }}">{{ o }}</option></sc-for>
+                </select>
+              </div>
+              <div style="display:grid;grid-template-columns:var(--cols-2);gap:1.5rem">
+                <div>
+                  <label style="display:block;font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--text-muted);margin-bottom:.5rem">{{ lDate }}</label>
+                  <input type="date" value="{{ vDate }}" onChange="{{ onDate }}" disabled="{{ vTbd }}" style="width:100%;background:{{ bgDate }};border:1px solid var(--line-strong);color:var(--text);padding:.875rem 1rem;font-family:var(--fb);font-size:1.0625rem;min-height:48px">
+                  <label style="display:flex;gap:.625rem;align-items:center;margin-top:.625rem;font-size:.9375rem;color:var(--text-muted);cursor:pointer"><input type="checkbox" checked="{{ vTbd }}" onChange="{{ onTbd }}" style="width:18px;height:18px;accent-color:var(--accent)">{{ lTbd }}</label>
+                </div>
+                <div>
+                  <label style="display:block;font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--text-muted);margin-bottom:.5rem">{{ lPart }}</label>
+                  <select value="{{ vPart }}" onChange="{{ onPart }}" style="width:100%;background:var(--bg);border:1px solid var(--line-strong);color:var(--text);padding:.875rem 1rem;font-family:var(--fb);font-size:1.0625rem;min-height:48px">
+                    <sc-for list="{{ partOpts }}" as="o" hint-placeholder-count="5"><option value="{{ o }}">{{ o }}</option></sc-for>
+                  </select>
+                </div>
+              </div>
+              <div style="display:grid;grid-template-columns:var(--cols-2);gap:1.5rem">
+                <div>
+                  <label style="display:block;font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--text-muted);margin-bottom:.5rem">{{ lZone }}</label>
+                  <select value="{{ vZone }}" onChange="{{ onZone }}" style="width:100%;background:var(--bg);border:1px solid var(--line-strong);color:var(--text);padding:.875rem 1rem;font-family:var(--fb);font-size:1.0625rem;min-height:48px">
+                    <sc-for list="{{ zoneOpts }}" as="o" hint-placeholder-count="5"><option value="{{ o }}">{{ o }}</option></sc-for>
+                  </select>
+                </div>
+                <div>
+                  <label style="display:block;font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--text-muted);margin-bottom:.5rem">{{ lVille }}</label>
+                  <input type="text" value="{{ vVille }}" onChange="{{ onVille }}" style="width:100%;background:var(--bg);border:1px solid var(--line-strong);color:var(--text);padding:.875rem 1rem;font-family:var(--fb);font-size:1.0625rem;min-height:48px">
+                </div>
+              </div>
+              <div>
+                <p style="font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--text-muted);margin-bottom:.75rem">{{ lPublic }}</p>
+                <div style="display:flex;flex-wrap:wrap;gap:.625rem">
+                  <sc-for list="{{ pubs }}" as="c" hint-placeholder-count="3">
+                    <button type="button" onClick="{{ c.on }}" aria-pressed="{{ c.active }}" style="min-height:44px;padding:.625rem 1rem;cursor:pointer;font-family:var(--fb);font-size:.9375rem;background:{{ c.bg }};border:1px solid {{ c.bd }};color:{{ c.fg }};transition:background-color .2s ease,border-color .2s ease,color .2s ease">{{ c.label }}</button>
+                  </sc-for>
+                </div>
+              </div>
+            </div>
+            </sc-if>
+
+            <sc-if value="{{ atOrg }}" hint-placeholder-val="{{ false }}">
+            <div style="display:grid;gap:1.75rem">
+              <div>
+                <p style="height:3px;background:var(--mad);width:44px"></p>
+                <h2 style="font-size:1.75rem;font-weight:400;letter-spacing:0;margin-top:1rem">{{ hOrg }}</h2>
+                <p style="color:var(--text-muted);font-size:.9375rem;margin-top:.625rem;max-width:52ch">{{ pOrg }}</p>
+              </div>
+              <div style="display:flex;flex-wrap:wrap;gap:.625rem">
+                <sc-for list="{{ orgChips }}" as="c" hint-placeholder-count="7">
+                  <button type="button" onClick="{{ c.on }}" aria-pressed="{{ c.active }}" style="display:inline-flex;align-items:center;gap:.5rem;min-height:46px;padding:.625rem 1rem;cursor:pointer;font-family:var(--fb);font-size:.9375rem;text-align:left;background:{{ c.bg }};border:1px solid {{ c.bd }};color:{{ c.fg }};transition:background-color .2s ease,border-color .2s ease,color .2s ease"><span aria-hidden="true" style="font-family:var(--fd);font-weight:600">{{ c.sign }}</span>{{ c.label }}</button>
+                </sc-for>
+              </div>
+              <div>
+                <label style="display:block;font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--text-muted);margin-bottom:.5rem">{{ lBudget }}</label>
+                <select value="{{ vBudget }}" onChange="{{ onBudget }}" style="width:100%;background:var(--bg);border:1px solid var(--line-strong);color:var(--text);padding:.875rem 1rem;font-family:var(--fb);font-size:1.0625rem;min-height:48px">
+                  <sc-for list="{{ budgetOpts }}" as="o" hint-placeholder-count="5"><option value="{{ o }}">{{ o }}</option></sc-for>
+                </select>
+              </div>
+            </div>
+            </sc-if>
+
+            <sc-if value="{{ atTech }}" hint-placeholder-val="{{ false }}">
+            <div style="display:grid;gap:1.75rem">
+              <div>
+                <p style="height:3px;background:var(--accent);width:44px"></p>
+                <h2 style="font-size:1.75rem;font-weight:400;letter-spacing:0;margin-top:1rem">{{ hTech }}</h2>
+                <p style="color:var(--text-muted);font-size:.9375rem;margin-top:.625rem;max-width:52ch">{{ pTech }}</p>
+              </div>
+              <div style="display:flex;flex-wrap:wrap;gap:.625rem">
+                <sc-for list="{{ techChips }}" as="c" hint-placeholder-count="7">
+                  <button type="button" onClick="{{ c.on }}" aria-pressed="{{ c.active }}" style="display:inline-flex;align-items:center;gap:.5rem;min-height:46px;padding:.625rem 1rem;cursor:pointer;font-family:var(--fb);font-size:.9375rem;text-align:left;background:{{ c.bg }};border:1px solid {{ c.bd }};color:{{ c.fg }};transition:background-color .2s ease,border-color .2s ease,color .2s ease"><span aria-hidden="true" style="font-family:var(--fd);font-weight:600">{{ c.sign }}</span>{{ c.label }}</button>
+                </sc-for>
+              </div>
+              <sc-if value="{{ wantsCapt }}" hint-placeholder-val="{{ false }}">
+              <div style="display:grid;grid-template-columns:var(--cols-2);gap:1.5rem;border-left:3px solid var(--accent);padding-left:1.25rem">
+                <div>
+                  <label style="display:block;font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--text-muted);margin-bottom:.5rem">{{ lCams }}</label>
+                  <select value="{{ vCams }}" onChange="{{ onCams }}" style="width:100%;background:var(--bg);border:1px solid var(--line-strong);color:var(--text);padding:.875rem 1rem;font-family:var(--fb);font-size:1.0625rem;min-height:48px">
+                    <sc-for list="{{ camOpts }}" as="o" hint-placeholder-count="5"><option value="{{ o }}">{{ o }}</option></sc-for>
+                  </select>
+                </div>
+                <div>
+                  <label style="display:block;font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--text-muted);margin-bottom:.5rem">{{ lDelai }}</label>
+                  <select value="{{ vDelai }}" onChange="{{ onDelai }}" style="width:100%;background:var(--bg);border:1px solid var(--line-strong);color:var(--text);padding:.875rem 1rem;font-family:var(--fb);font-size:1.0625rem;min-height:48px">
+                    <sc-for list="{{ delaiOpts }}" as="o" hint-placeholder-count="4"><option value="{{ o }}">{{ o }}</option></sc-for>
+                  </select>
+                </div>
+              </div>
+              </sc-if>
+              <div>
+                <p style="font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--text-muted);margin-bottom:.75rem">{{ lLivr }}</p>
+                <div style="display:flex;flex-wrap:wrap;gap:.625rem">
+                  <sc-for list="{{ livrChips }}" as="c" hint-placeholder-count="5">
+                    <button type="button" onClick="{{ c.on }}" aria-pressed="{{ c.active }}" style="display:inline-flex;align-items:center;gap:.5rem;min-height:44px;padding:.5625rem 1rem;cursor:pointer;font-family:var(--fb);font-size:.9375rem;background:{{ c.bg }};border:1px solid {{ c.bd }};color:{{ c.fg }};transition:background-color .2s ease,border-color .2s ease,color .2s ease"><span aria-hidden="true" style="font-family:var(--fd);font-weight:600">{{ c.sign }}</span>{{ c.label }}</button>
+                  </sc-for>
+                </div>
+              </div>
+            </div>
+            </sc-if>
+
+            <sc-if value="{{ atContact }}" hint-placeholder-val="{{ false }}">
+            <div style="display:grid;gap:1.5rem">
+              <div>
+                <label style="display:block;font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--text-muted);margin-bottom:.5rem">{{ lProjet }}</label>
+                <textarea rows="4" value="{{ vMsg }}" onChange="{{ onMsg }}" placeholder="{{ phProjet }}" style="width:100%;background:var(--bg);border:1px solid var(--line-strong);color:var(--text);padding:.875rem 1rem;font-family:var(--fb);font-size:1.0625rem;resize:vertical"></textarea>
+              </div>
+              <div style="display:grid;grid-template-columns:var(--cols-2);gap:1.5rem">
+                <div>
+                  <label style="display:block;font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--text-muted);margin-bottom:.5rem">{{ lNom }}</label>
+                  <input type="text" value="{{ vNom }}" onChange="{{ onNom }}" style="width:100%;background:var(--bg);border:1px solid var(--line-strong);color:var(--text);padding:.875rem 1rem;font-family:var(--fb);font-size:1.0625rem;min-height:48px">
+                </div>
+                <div>
+                  <label style="display:block;font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--text-muted);margin-bottom:.5rem">{{ lSoc }}</label>
+                  <input type="text" value="{{ vOrg }}" onChange="{{ onOrg }}" style="width:100%;background:var(--bg);border:1px solid var(--line-strong);color:var(--text);padding:.875rem 1rem;font-family:var(--fb);font-size:1.0625rem;min-height:48px">
+                </div>
+              </div>
+              <div style="display:grid;grid-template-columns:var(--cols-2);gap:1.5rem">
+                <div>
+                  <label style="display:block;font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--text-muted);margin-bottom:.5rem">{{ lMail }}</label>
+                  <input type="email" value="{{ vMail }}" onChange="{{ onMail }}" style="width:100%;background:var(--bg);border:1px solid {{ bdMail }};color:var(--text);padding:.875rem 1rem;font-family:var(--fb);font-size:1.0625rem;min-height:48px">
+                </div>
+                <div>
+                  <label style="display:block;font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--text-muted);margin-bottom:.5rem">{{ lTel }}</label>
+                  <input type="tel" value="{{ vTel }}" onChange="{{ onTel }}" style="width:100%;background:var(--bg);border:1px solid var(--line-strong);color:var(--text);padding:.875rem 1rem;font-family:var(--fb);font-size:1.0625rem;min-height:48px">
+                </div>
+              </div>
+              <label style="display:flex;gap:.75rem;align-items:flex-start;font-size:.875rem;color:var(--text-muted)">
+                <input type="checkbox" checked="{{ vRgpd }}" onChange="{{ onRgpd }}" style="margin-top:.25rem;width:20px;height:20px;flex:none;accent-color:var(--accent)">
+                <span>{{ lRgpd }}</span>
+              </label>
+            </div>
+            </sc-if>
+
+            <div style="display:flex;flex-wrap:wrap;gap:.875rem;align-items:center;justify-content:space-between;padding-top:1.5rem;border-top:1px solid var(--line)">
+              <sc-if value="{{ canBack }}" hint-placeholder-val="{{ false }}">
+                <button type="button" onClick="{{ back }}" style="min-height:48px;padding:.875rem 1.25rem;background:none;border:1px solid var(--line-strong);cursor:pointer;font-family:var(--fd);font-size:.875rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--text)" style-hover="border-color:var(--text)">{{ lBack }}</button>
+              </sc-if>
+              <sc-if value="{{ canNext }}" hint-placeholder-val="{{ true }}">
+                <button type="button" onClick="{{ next }}" style="min-height:48px;padding:.875rem 1.75rem;margin-left:auto;background:var(--accent);border:1px solid var(--accent);color:#fff;cursor:pointer;font-family:var(--fd);font-size:.875rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;transition:background-color .22s ease,transform .28s cubic-bezier(.2,.7,.3,1)" style-hover="background:var(--accent-hover);transform:translateY(-2px)">{{ lNext }}</button>
+              </sc-if>
+              <sc-if value="{{ atContact }}" hint-placeholder-val="{{ false }}">
+                <button type="submit" disabled="{{ notReady }}" style="min-height:48px;padding:.875rem 1.75rem;margin-left:auto;background:{{ subBg }};border:1px solid {{ subBg }};color:#fff;cursor:{{ subCur }};font-family:var(--fd);font-size:.875rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;transition:background-color .22s ease">{{ lSend }}</button>
+              </sc-if>
+            </div>
+          </form>
+          </sc-if>
+        </div>
+
+        <aside style="display:flex;flex-direction:column;gap:calc(var(--spy) * .5);position:var(--aside-pos);top:var(--header-off)">
+          <div style="display:var(--score-aside-d);border-top:1px solid var(--text);padding-top:1.125rem">
+            <div style="display:flex;align-items:baseline;justify-content:space-between;gap:1rem">
+              <span style="font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--text-subtle)">{{ scTitle }}</span>
+              <span style="font-family:var(--fd);font-weight:300;font-size:2.75rem;line-height:1;font-variant-numeric:tabular-nums;color:{{ scColor }};transition:color .35s ease">{{ scPct }}</span>
+            </div>
+            <p style="font-family:var(--fd);font-size:1.125rem;font-weight:400;letter-spacing:0;margin-top:.375rem;color:{{ scColor }};transition:color .35s ease">{{ scLabel }}</p>
+            <sc-for list="{{ bars }}" as="b" hint-placeholder-count="3">
+              <div style="margin-top:1.375rem">
+                <p style="display:flex;justify-content:space-between;gap:1rem;font-family:var(--fd);font-size:.75rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--text-subtle)"><span>{{ b.label }}</span><span style="font-variant-numeric:tabular-nums">{{ b.pct }}</span></p>
+                <div style="display:grid;grid-template-columns:{{ b.cols }};gap:3px;margin-top:.5rem">
+                  <sc-for list="{{ b.segs }}" as="s" hint-placeholder-count="5"><span style="height:9px;background:{{ s.c }};transition:background-color .3s ease"></span></sc-for>
+                </div>
+              </div>
+            </sc-for>
+            <p style="font-size:.9375rem;color:var(--text-muted);margin-top:1.5rem;max-width:36ch">{{ scHint }}</p>
+          </div>
+          <div style="border-top:1px solid var(--line);padding-top:calc(var(--spy) * .4)">
+            <img src="assets/madeet-wordmark.png" alt="Madeet" style="height:24px;width:auto">
+            <p data-t="co.mad.r" style="font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--text-subtle);margin-top:.875rem">Organisation, lieux, logistique</p>
+            <p style="margin-top:.5rem;font-size:.9375rem"><a href="mailto:contact@madeet.com" style="text-decoration:none;color:var(--mad-ink)" style-hover="text-decoration:underline">contact@madeet.com</a></p>
+            <p style="margin-top:1.25rem;font-family:var(--fd);font-size:1rem;font-weight:400;letter-spacing:.14em;text-transform:uppercase;line-height:1">Pleine Image <span style="color:var(--accent);font-weight:600">Live</span></p>
+            <p data-t="co.pi.r" style="font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--text-subtle);margin-top:.875rem">Technique, régie, captation</p>
+            <p style="margin-top:.5rem;font-size:.9375rem"><a href="mailto:contact@pleineimage.com" style="text-decoration:none" style-hover="text-decoration:underline">contact@pleineimage.com</a></p>
+            <p data-t="co.pi.adr" style="margin-top:.875rem;font-size:.9375rem;color:var(--text-muted)">2 boulevard de la Libération, bâtiment A2, 93200 Saint-Denis — métro ligne 14.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </div>
+  </sc-if>
+
+  <sc-if value="{{ isLegal }}" hint-placeholder-val="{{ false }}">
+  <div data-screen-label="Mentions légales">
+    <section style="background:var(--ink-bg);color:var(--ink-text);padding:calc(var(--spy) * .95) 0 calc(var(--spy) * .7)">
+      <div style="max-width:1600px;margin:0 auto;padding:0 var(--gut)">
+        <h1 data-t="lg.h1" style="font-size:calc(var(--h1) * .6);max-width:24ch">Mentions légales et données personnelles</h1>
+      </div>
+    </section>
+    <section style="background:var(--bg);padding:var(--spy) 0">
+      <div style="max-width:1600px;margin:0 auto;padding:0 var(--gut);display:grid;grid-template-columns:var(--cols-2);gap:calc(var(--gx) * 1.5)">
+        <div>
+          <h2 data-t="lg.e.h" style="font-size:1.5rem;font-weight:400;letter-spacing:0">Éditeurs du site</h2>
+          <p data-t="lg.e.p" style="color:var(--text-muted);font-size:.9375rem;margin-top:1rem;max-width:60ch">Ce site présente une offre commune à deux sociétés indépendantes : Madeet, agence événementielle, adossée à ReachGlobal Holding, et Pleine Image, société de production audiovisuelle, 2 boulevard de la Libération, bâtiment A2, 93200 Saint-Denis. Chaque société reste responsable de ses propres prestations et de sa facturation.</p>
+          <h2 data-t="lg.h.h" style="font-size:1.5rem;font-weight:400;letter-spacing:0;margin-top:calc(var(--spy) * .5)">Hébergement</h2>
+          <p data-t="lg.h.p" style="color:var(--text-muted);font-size:.9375rem;margin-top:1rem;max-width:60ch">À compléter avec le nom, l'adresse et le téléphone de l'hébergeur retenu pour la mise en ligne.</p>
+          <h2 data-t="lg.p.h" style="font-size:1.5rem;font-weight:400;letter-spacing:0;margin-top:calc(var(--spy) * .5)">Propriété intellectuelle</h2>
+          <p data-t="lg.p.p" style="color:var(--text-muted);font-size:.9375rem;margin-top:1rem;max-width:60ch">Les textes, images, vidéos, marques et logos présents sur ce site sont la propriété de leurs titulaires respectifs. Toute reproduction sans autorisation écrite est interdite.</p>
+        </div>
+        <div style="border-left:var(--split-bl);padding-left:var(--split-pl)">
+          <h2 data-t="lg.d.h" style="font-size:1.5rem;font-weight:400;letter-spacing:0">Données personnelles</h2>
+          <p data-t="lg.d.p" style="color:var(--text-muted);font-size:.9375rem;margin-top:1rem;max-width:60ch">Les informations saisies dans le formulaire servent uniquement à répondre à votre demande et à établir un devis. Elles sont partagées entre Madeet et Pleine Image pour les besoins de cette réponse, ne sont ni cédées ni revendues, et sont conservées trois ans après le dernier échange.</p>
+          <p data-t="lg.d.p2" style="color:var(--text-muted);font-size:.9375rem;margin-top:1rem;max-width:60ch">Vous disposez d'un droit d'accès, de rectification, d'effacement et d'opposition, exerçable à contact@pleineimage.com ou contact@madeet.com. En cas de désaccord, vous pouvez saisir la CNIL.</p>
+          <h2 data-t="lg.c.h" style="font-size:1.5rem;font-weight:400;letter-spacing:0;margin-top:calc(var(--spy) * .5)">Traceurs</h2>
+          <p data-t="lg.c.p" style="color:var(--text-muted);font-size:.9375rem;margin-top:1rem;max-width:60ch">Ce site ne dépose aucun cookie de mesure d'audience ni de publicité, et n'appelle aucun service tiers. Les polices et les images sont servies depuis le site lui-même.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+  </sc-if>
+
+  <footer style="background:var(--ink-bg);color:var(--ink-text);padding:var(--spy) 0 1.5rem">
+    <div style="max-width:1600px;margin:0 auto;padding:0 var(--gut)">
+      <div style="display:grid;grid-template-columns:var(--cols-footer);gap:calc(var(--gx) * 1.5)">
+        <div>
+          <div style="display:flex;align-items:center;gap:.875rem;flex-wrap:wrap">
+            <img src="assets/madeet-wordmark-light.png" alt="Madeet" style="height:26px;width:auto">
+            <span aria-hidden="true" style="font-family:var(--fd);font-size:1rem;font-weight:300;color:var(--ink-muted)">×</span>
+            <span style="font-family:var(--fd);font-size:.9375rem;font-weight:400;letter-spacing:.18em;text-transform:uppercase;line-height:1">Pleine Image <span style="color:var(--blue-300);font-weight:600">Live</span></span>
+          </div>
+          <p data-t="ft.p" style="color:var(--ink-muted);font-size:.9375rem;margin-top:1.25rem;max-width:44ch">L'organisation de l'événement et sa production technique, sous un seul contrat. Paris, France, international.</p>
+        </div>
+        <nav>
+          <p data-t="ft.nav" style="font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--ink-muted)">Le site</p>
+          <ul style="display:flex;flex-direction:column;gap:.5rem;margin-top:1rem;font-size:.9375rem">
+            <li><a href="#" data-t="nav.accueil" onClick="{{ goHome }}" style="color:var(--ink-muted);text-decoration:none" style-hover="color:#fff;text-decoration:underline">Accueil</a></li>
+            <li><a href="#" data-t="nav.evenements2" onClick="{{ goEv }}" style="color:var(--ink-muted);text-decoration:none" style-hover="color:#fff;text-decoration:underline">Événements</a></li>
+            <li><a href="#" data-t="nav.dispositifs2" onClick="{{ goDi }}" style="color:var(--ink-muted);text-decoration:none" style-hover="color:#fff;text-decoration:underline">Dispositifs</a></li>
+            <li><a href="#" data-t="nav.methode2" onClick="{{ goMe }}" style="color:var(--ink-muted);text-decoration:none" style-hover="color:#fff;text-decoration:underline">Méthode</a></li>
+            <li><a href="#" data-t="nav.references2" onClick="{{ goRe }}" style="color:var(--ink-muted);text-decoration:none" style-hover="color:#fff;text-decoration:underline">Références</a></li>
+            <li><a href="#" data-t="nav.contact" onClick="{{ goCo }}" style="color:var(--ink-muted);text-decoration:none" style-hover="color:#fff;text-decoration:underline">Demander un devis</a></li>
+          </ul>
+        </nav>
+        <div>
+          <p data-t="ft.contact" style="font-family:var(--fd);font-size:.8125rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;color:var(--ink-muted)">Contact</p>
+          <ul style="display:flex;flex-direction:column;gap:.5rem;margin-top:1rem;font-size:.9375rem">
+            <li><a href="mailto:contact@madeet.com" style="color:var(--ink-muted);text-decoration:none" style-hover="color:#fff;text-decoration:underline">contact@madeet.com</a></li>
+            <li><a href="mailto:contact@pleineimage.com" style="color:var(--ink-muted);text-decoration:none" style-hover="color:#fff;text-decoration:underline">contact@pleineimage.com</a></li>
+            <li><a href="tel:+33756996356" style="color:var(--ink-muted);text-decoration:none" style-hover="color:#fff;text-decoration:underline">+33 7 56 99 63 56</a></li>
+            <li><a href="tel:+33970300731" style="color:var(--ink-muted);text-decoration:none" style-hover="color:#fff;text-decoration:underline">09 70 30 07 31</a></li>
+          </ul>
+        </div>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:.75rem 1rem;align-items:baseline;margin-top:var(--spy);padding-top:1.25rem;border-top:1px solid var(--ink-line);font-size:.875rem;color:var(--ink-muted)">
+        <span>© 2026 Madeet — Pleine Image</span>
+        <span aria-hidden="true">·</span>
+        <a href="#" data-t="ft.legal" onClick="{{ goLegal }}" style="color:var(--ink-muted);text-decoration:none" style-hover="color:#fff;text-decoration:underline">Mentions légales et données personnelles</a>
+      </div>
+    </div>
+  </footer>
+
+  <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+    <div style="position:fixed;inset:0;z-index:60;background:var(--ink-bg);color:var(--ink-text);overflow-y:auto;padding:16px var(--gut) var(--spy)">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:44px">
+        <img src="assets/madeet-wordmark-light.png" alt="Madeet" style="height:24px;width:auto">
+        <button onClick="{{ closeMenu }}" aria-label="Fermer le menu" style="background:none;border:0;cursor:pointer;font-family:var(--fd);font-size:.9375rem;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-text);min-height:44px;padding:0">Fermer ✕</button>
+      </div>
+      <ul style="display:flex;flex-direction:column;margin-top:2.5rem">
+        <li style="border-top:1px solid var(--ink-line)"><a href="#" onClick="{{ goHome }}" style="display:block;padding:1.125rem 0;font-family:var(--fd);font-size:1.75rem;font-weight:400;color:var(--ink-text);text-decoration:none">Accueil</a></li>
+        <li style="border-top:1px solid var(--ink-line)"><a href="#" onClick="{{ goEv }}" style="display:block;padding:1.125rem 0;font-family:var(--fd);font-size:1.75rem;font-weight:400;color:var(--ink-text);text-decoration:none">Événements</a></li>
+        <li style="border-top:1px solid var(--ink-line)"><a href="#" onClick="{{ goDi }}" style="display:block;padding:1.125rem 0;font-family:var(--fd);font-size:1.75rem;font-weight:400;color:var(--ink-text);text-decoration:none">Dispositifs</a></li>
+        <li style="border-top:1px solid var(--ink-line)"><a href="#" onClick="{{ goMe }}" style="display:block;padding:1.125rem 0;font-family:var(--fd);font-size:1.75rem;font-weight:400;color:var(--ink-text);text-decoration:none">Méthode</a></li>
+        <li style="border-top:1px solid var(--ink-line);border-bottom:1px solid var(--ink-line)"><a href="#" onClick="{{ goRe }}" style="display:block;padding:1.125rem 0;font-family:var(--fd);font-size:1.75rem;font-weight:400;color:var(--ink-text);text-decoration:none">Références</a></li>
+      </ul>
+      <a href="#" onClick="{{ goCo }}" style="display:flex;align-items:center;justify-content:center;margin-top:2rem;min-height:52px;padding:.875rem 1.5rem;font-family:var(--fd);font-size:.9375rem;font-weight:600;letter-spacing:var(--ls);text-transform:uppercase;background:var(--mad);border:1px solid var(--mad);color:#14171A;text-decoration:none;line-height:1">Demander un devis</a>
+      <div style="display:flex;gap:.5rem;align-items:baseline;margin-top:2rem;font-family:var(--fd);font-size:1rem;font-weight:600;letter-spacing:.13em;text-transform:uppercase">
+        <button type="button" onClick="{{ setFr }}" style="background:none;border:0;padding:0;cursor:pointer;font:inherit;letter-spacing:inherit;color:{{ cFr }}">FR</button>
+        <span aria-hidden="true" style="color:var(--ink-muted)">/</span>
+        <button type="button" onClick="{{ setEn }}" style="background:none;border:0;padding:0;cursor:pointer;font:inherit;letter-spacing:inherit;color:{{ cEn }}">EN</button>
+        <span aria-hidden="true" style="color:var(--ink-muted)">/</span>
+        <button type="button" onClick="{{ setEs }}" style="background:none;border:0;padding:0;cursor:pointer;font:inherit;letter-spacing:inherit;color:{{ cEs }}">ES</button>
+      </div>
+    </div>
+  </sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;parite&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Deux couleurs&quot;,&quot;Bleu dominant&quot;,&quot;Ocre dominant&quot;],&quot;default&quot;:&quot;Deux couleurs&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Co-branding&quot;},&quot;showChiffres&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Accueil&quot;}}">
+class Component extends DCLogic {
+  state = {
+    page: "home", menuOpen: false, lang: "fr", sent: false,
+    mode: "complete", step: 0,
+    evt: "", date: "", tbd: false, part: "", zone: "", ville: "", pub: "",
+    sel: {}, cams: "", delai: "", budget: "",
+    nom: "", org: "", mail: "", tel: "", msg: "", rgpd: false
+  };
+
+  COPY = {
+    fr: {
+      modes: [["complete", "Offre complète"], ["orga", "Organisation seule"], ["tech", "Technique seule"]],
+      modeHint: {
+        complete: "Nous prenons l'événement de bout en bout : organisation et technique sur un seul devis.",
+        orga: "Madeet organise, vous gardez votre prestataire technique habituel.",
+        tech: "Vous tenez l'événement, Pleine Image Live fournit la régie et l'image."
+      },
+      steps: { event: "Événement", org: "Organisation", tech: "Technique", contact: "Contact" },
+      evtOpts: ["À préciser", "Convention, séminaire", "Congrès, salon professionnel", "Assemblée générale, séance publique", "Lancement produit", "Roadshow international", "Soirée, remise de prix", "Comité, réunion stratégique"],
+      partOpts: ["À préciser", "Moins de 80", "80 à 300", "300 à 800", "800 à 2 000", "Plus de 2 000"],
+      zoneOpts: ["À préciser", "Île-de-France", "Région française", "Europe", "International", "Plusieurs villes"],
+      pubs: [["presentiel", "Présentiel"], ["hybride", "Hybride"], ["distanciel", "Distanciel"]],
+      budgetOpts: ["À définir ensemble", "Moins de 25 k€", "25 à 60 k€", "60 à 150 k€", "Plus de 150 k€"],
+      camOpts: ["À conseiller", "1 caméra", "2 à 3 caméras", "4 à 6 caméras", "Plus de 6 caméras"],
+      delaiOpts: ["À préciser", "Direct uniquement", "Replay sous 72 h", "Film monté sous une semaine", "Livraison sous quinze jours"],
+      org: [["lieu", "Recherche de lieu"], ["scenographie", "Scénographie"], ["logistique", "Transports, hébergement"], ["restauration", "Restauration"], ["inscriptions", "Inscriptions, accueil"], ["soiree", "Soirée, animation"], ["international", "Partenaires locaux à l'étranger"]],
+      tech: [["son", "Sonorisation, micros"], ["lumiere", "Création lumière"], ["ecrans", "Écrans LED, projection"], ["captation", "Captation multicaméra"], ["direct", "Diffusion en direct"], ["regie", "Régie générale"], ["studio", "Tournage en studio en amont"]],
+      livr: [["replay", "Replay des séances"], ["film", "Film de restitution"], ["extraits", "Extraits réseaux"], ["podcast", "Podcast"], ["photo", "Reportage photo"]],
+      hOrg: "Ce que Madeet prend en charge",
+      pOrg: "Cochez ce qui vous manque. Ce qui n'est pas coché reste chez vous ou chez vos prestataires.",
+      hTech: "Ce que Pleine Image Live installe",
+      pTech: "Le parc et les équipes sont à nous : ce qui est coché est réalisé en interne, pas sous-traité.",
+      lMode: "Ce que vous nous confiez", lType: "Type d'événement", lDate: "Date", lTbd: "Pas encore fixée",
+      lPart: "Participants", lZone: "Où", lVille: "Ville ou lieu envisagé", lPublic: "Format",
+      lBudget: "Budget envisagé", lCams: "Caméras", lDelai: "Délai de livraison", lLivr: "Ce qui doit rester après",
+      lProjet: "Le déroulé en quelques lignes", phProjet: "Plénière le matin, ateliers l'après-midi, dîner assis le soir…",
+      lNom: "Nom et prénom", lSoc: "Structure", lMail: "Courriel", lTel: "Téléphone",
+      lRgpd: "J'accepte que ces informations soient utilisées pour répondre à ma demande. Elles ne sont ni cédées ni revendues.",
+      lBack: "Retour", lNext: "Continuer", lSend: "Envoyer la demande",
+      scTitle: "Précision du brief", bars: { event: "Événement", org: "Organisation", tech: "Technique" },
+      labels: ["Feuille blanche", "Brief esquissé", "Brief solide", "Brief détaillé", "Prêt à envoyer", "Brief complet"],
+      missing: { date: "la date", type: "le type d'événement", part: "le nombre de participants", zone: "la ville ou la zone", pub: "le format", org: "au moins un poste d'organisation", org3: "le détail de l'organisation", tech: "au moins un poste technique", tech3: "le détail du dispositif", cams: "le nombre de caméras", livr: "ce qui doit rester après", budget: "un ordre de budget", msg: "quelques lignes de déroulé", contact: "vos coordonnées" },
+      hintFull: "Tout est là : nous pouvons chiffrer poste par poste.",
+      hintReady: "Vous pouvez envoyer. Pour affiner le chiffrage : ",
+      hintMissing: "Il manque ", and: " et ",
+      okTitle: "Demande envoyée.", okAgain: "Nouvelle demande",
+      okBody: "Nous revenons sous 48 heures ouvrées avec un dispositif et un ordre de budget. Récapitulatif adressé à ",
+      rk: { mode: "Périmètre", evt: "Événement", when: "Date et lieu", org: "Organisation", tech: "Technique", livr: "Livrables", brief: "Brief" },
+      tbdTxt: "à définir", none: "—"
+    },
+    en: {
+      modes: [["complete", "Full offer"], ["orga", "Organisation only"], ["tech", "Technical only"]],
+      modeHint: {
+        complete: "We take the event end to end: organisation and technical on a single quote.",
+        orga: "Madeet organises, you keep your usual technical supplier.",
+        tech: "You own the event, Pleine Image Live brings the control room and the picture."
+      },
+      steps: { event: "Event", org: "Organisation", tech: "Technical", contact: "Contact" },
+      evtOpts: ["To be defined", "Convention, offsite", "Congress, trade show", "General assembly, public session", "Product launch", "International roadshow", "Evening, awards", "Committee, strategy meeting"],
+      partOpts: ["To be defined", "Under 80", "80 to 300", "300 to 800", "800 to 2,000", "Over 2,000"],
+      zoneOpts: ["To be defined", "Greater Paris", "Elsewhere in France", "Europe", "International", "Several cities"],
+      pubs: [["presentiel", "In person"], ["hybride", "Hybrid"], ["distanciel", "Remote"]],
+      budgetOpts: ["To be discussed", "Under €25k", "€25k to €60k", "€60k to €150k", "Over €150k"],
+      camOpts: ["Advise me", "1 camera", "2 to 3 cameras", "4 to 6 cameras", "More than 6 cameras"],
+      delaiOpts: ["To be defined", "Live only", "Replay within 72 h", "Edited film within a week", "Delivery within a fortnight"],
+      org: [["lieu", "Venue sourcing"], ["scenographie", "Staging"], ["logistique", "Travel, accommodation"], ["restauration", "Catering"], ["inscriptions", "Registration, welcome"], ["soiree", "Evening, entertainment"], ["international", "Local partners abroad"]],
+      tech: [["son", "PA, microphones"], ["lumiere", "Lighting design"], ["ecrans", "LED screens, projection"], ["captation", "Multicamera capture"], ["direct", "Live broadcast"], ["regie", "Show management"], ["studio", "Studio shoot beforehand"]],
+      livr: [["replay", "Session replays"], ["film", "Highlights film"], ["extraits", "Social cuts"], ["podcast", "Podcast"], ["photo", "Photo coverage"]],
+      hOrg: "What Madeet handles",
+      pOrg: "Tick what you are missing. Anything left unticked stays with you or your own suppliers.",
+      hTech: "What Pleine Image Live installs",
+      pTech: "The gear and the crews are ours: whatever is ticked is done in house, not subcontracted.",
+      lMode: "What you are handing us", lType: "Event type", lDate: "Date", lTbd: "Not fixed yet",
+      lPart: "Attendance", lZone: "Where", lVille: "City or venue", lPublic: "Format",
+      lBudget: "Budget range", lCams: "Cameras", lDelai: "Delivery time", lLivr: "What has to remain",
+      lProjet: "The run of the day, in a few lines", phProjet: "Plenary in the morning, workshops after lunch, seated dinner…",
+      lNom: "Full name", lSoc: "Organisation", lMail: "Email", lTel: "Phone",
+      lRgpd: "I agree that this information may be used to answer my request. It is neither shared nor sold.",
+      lBack: "Back", lNext: "Continue", lSend: "Send the request",
+      scTitle: "Brief accuracy", bars: { event: "Event", org: "Organisation", tech: "Technical" },
+      labels: ["Blank sheet", "Brief sketched", "Solid brief", "Detailed brief", "Ready to send", "Complete brief"],
+      missing: { date: "the date", type: "the event type", part: "the attendance", zone: "the city or region", pub: "the format", org: "at least one organisation item", org3: "more detail on the organisation", tech: "at least one technical item", tech3: "more detail on the setup", cams: "the number of cameras", livr: "what has to remain afterwards", budget: "a budget range", msg: "a few lines on the run of the day", contact: "your contact details" },
+      hintFull: "Everything is here: we can cost it line by line.",
+      hintReady: "You can send it. To sharpen the costing: ",
+      hintMissing: "Still missing: ", and: " and ",
+      okTitle: "Request sent.", okAgain: "New request",
+      okBody: "We will come back within 48 working hours with a setup and a budget range. Summary sent to ",
+      rk: { mode: "Scope", evt: "Event", when: "Date and place", org: "Organisation", tech: "Technical", livr: "Deliverables", brief: "Brief" },
+      tbdTxt: "to be defined", none: "—"
+    },
+    es: {
+      modes: [["complete", "Oferta completa"], ["orga", "Solo organización"], ["tech", "Solo técnica"]],
+      modeHint: {
+        complete: "Nos hacemos cargo del evento de principio a fin: organización y técnica en un solo presupuesto.",
+        orga: "Madeet organiza y usted mantiene su proveedor técnico habitual.",
+        tech: "Usted tiene el evento, Pleine Image Live aporta el control y la imagen."
+      },
+      steps: { event: "Evento", org: "Organización", tech: "Técnica", contact: "Contacto" },
+      evtOpts: ["Por definir", "Convención, seminario", "Congreso, feria profesional", "Junta general, sesión pública", "Lanzamiento de producto", "Roadshow internacional", "Velada, entrega de premios", "Comité, reunión estratégica"],
+      partOpts: ["Por definir", "Menos de 80", "80 a 300", "300 a 800", "800 a 2.000", "Más de 2.000"],
+      zoneOpts: ["Por definir", "Gran París", "Otra región francesa", "Europa", "Internacional", "Varias ciudades"],
+      pubs: [["presentiel", "Presencial"], ["hybride", "Híbrido"], ["distanciel", "A distancia"]],
+      budgetOpts: ["Por concretar", "Menos de 25 k€", "25 a 60 k€", "60 a 150 k€", "Más de 150 k€"],
+      camOpts: ["A recomendar", "1 cámara", "2 a 3 cámaras", "4 a 6 cámaras", "Más de 6 cámaras"],
+      delaiOpts: ["Por definir", "Solo directo", "Repetición en 72 h", "Vídeo montado en una semana", "Entrega en quince días"],
+      org: [["lieu", "Búsqueda de sede"], ["scenographie", "Escenografía"], ["logistique", "Transportes, alojamiento"], ["restauration", "Restauración"], ["inscriptions", "Inscripciones, recepción"], ["soiree", "Velada, animación"], ["international", "Socios locales en el extranjero"]],
+      tech: [["son", "Sonorización, micrófonos"], ["lumiere", "Diseño de iluminación"], ["ecrans", "Pantallas LED, proyección"], ["captation", "Realización multicámara"], ["direct", "Emisión en directo"], ["regie", "Dirección técnica"], ["studio", "Rodaje en estudio previo"]],
+      livr: [["replay", "Repetición de las sesiones"], ["film", "Vídeo resumen"], ["extraits", "Cortes para redes"], ["podcast", "Podcast"], ["photo", "Reportaje fotográfico"]],
+      hOrg: "De qué se encarga Madeet",
+      pOrg: "Marque lo que le falta. Lo que no se marca queda de su lado o de sus proveedores.",
+      hTech: "Qué instala Pleine Image Live",
+      pTech: "El material y los equipos son nuestros: lo marcado se realiza internamente, no se subcontrata.",
+      lMode: "Qué nos encarga", lType: "Tipo de evento", lDate: "Fecha", lTbd: "Aún sin fijar",
+      lPart: "Asistentes", lZone: "Dónde", lVille: "Ciudad o sede prevista", lPublic: "Formato",
+      lBudget: "Presupuesto previsto", lCams: "Cámaras", lDelai: "Plazo de entrega", lLivr: "Lo que debe quedar",
+      lProjet: "El desarrollo en unas líneas", phProjet: "Plenaria por la mañana, talleres por la tarde, cena sentada…",
+      lNom: "Nombre y apellidos", lSoc: "Entidad", lMail: "Correo electrónico", lTel: "Teléfono",
+      lRgpd: "Acepto que estos datos se utilicen para responder a mi solicitud. No se ceden ni se venden.",
+      lBack: "Atrás", lNext: "Continuar", lSend: "Enviar la solicitud",
+      scTitle: "Precisión del briefing", bars: { event: "Evento", org: "Organización", tech: "Técnica" },
+      labels: ["Hoja en blanco", "Briefing esbozado", "Briefing sólido", "Briefing detallado", "Listo para enviar", "Briefing completo"],
+      missing: { date: "la fecha", type: "el tipo de evento", part: "el número de asistentes", zone: "la ciudad o la zona", pub: "el formato", org: "al menos una partida de organización", org3: "más detalle de la organización", tech: "al menos una partida técnica", tech3: "más detalle del dispositivo", cams: "el número de cámaras", livr: "lo que debe quedar después", budget: "un orden de presupuesto", msg: "unas líneas sobre el desarrollo", contact: "sus datos de contacto" },
+      hintFull: "Está todo: podemos presupuestar partida por partida.",
+      hintReady: "Ya puede enviar. Para afinar el presupuesto: ",
+      hintMissing: "Falta ", and: " y ",
+      okTitle: "Solicitud enviada.", okAgain: "Nueva solicitud",
+      okBody: "Le respondemos en 48 horas laborables con un dispositivo y un orden de presupuesto. Resumen enviado a ",
+      rk: { mode: "Alcance", evt: "Evento", when: "Fecha y lugar", org: "Organización", tech: "Técnica", livr: "Entregables", brief: "Briefing" },
+      tbdTxt: "por definir", none: "—"
+    }
+  };
+
+  C() { return this.COPY[this.state.lang] || this.COPY.fr; }
+
+  go(p) {
+    return (e) => {
+      if (e && e.preventDefault) e.preventDefault();
+      this.setState({ page: p, menuOpen: false }, () => {
+        window.scrollTo(0, 0);
+        this.applyLang();
+      });
+    };
+  }
+
+  componentDidMount() {
+    this.cacheFr();
+    const saved = (() => { try { return localStorage.getItem("mpi-lang"); } catch (e) { return null; } })();
+    const nav = (navigator.language || "fr").slice(0, 2).toLowerCase();
+    const l = saved || (["en", "es"].indexOf(nav) > -1 ? nav : "fr");
+    if (l !== "fr") this.setState({ lang: l }, () => this.applyLang());
+  }
+
+  cacheFr() {
+    document.querySelectorAll("[data-t]").forEach((el) => {
+      if (!el.dataset.fr) el.dataset.fr = el.innerHTML;
+    });
+  }
+
+  applyLang() {
+    this.cacheFr();
+    const dicts = window.MPI_I18N || {};
+    const d = dicts[this.state.lang] || null;
+    document.querySelectorAll("[data-t]").forEach((el) => {
+      const k = el.dataset.t;
+      const v = d && d[k];
+      el.innerHTML = v || el.dataset.fr || el.innerHTML;
+    });
+    document.documentElement.lang = this.state.lang;
+  }
+
+  setLang(l) {
+    return () => {
+      try { localStorage.setItem("mpi-lang", l); } catch (e) {}
+      this.setState({ lang: l, menuOpen: false }, () => this.applyLang());
+    };
+  }
+
+  field(k) { return (e) => this.setState({ [k]: e.target.type === "checkbox" ? e.target.checked : e.target.value }); }
+
+  navCol(p) { return this.state.page === p ? "var(--text)" : "var(--text-subtle)"; }
+  navUl(p) { return this.state.page === p ? "var(--accent)" : "transparent"; }
+  langCol(l) { return this.state.lang === l ? "var(--accent)" : "var(--text-subtle)"; }
+
+  stepKeys() {
+    const m = this.state.mode;
+    if (m === "orga") return ["event", "org", "contact"];
+    if (m === "tech") return ["event", "tech", "contact"];
+    return ["event", "org", "tech", "contact"];
+  }
+
+  at(k) { return this.stepKeys()[this.state.step] === k; }
+
+  isOn(k) { return !!this.state.sel[k]; }
+
+  toggle(k) {
+    return () => this.setState((s) => {
+      const sel = Object.assign({}, s.sel);
+      sel[k] = !sel[k];
+      return { sel };
+    });
+  }
+
+  chips(list, tone) {
+    const on = tone === "mad" ? "var(--mad)" : "var(--accent)";
+    const fgOn = tone === "mad" ? "#14171A" : "#FFFFFF";
+    return list.map((it) => {
+      const active = this.isOn(it[0]);
+      return {
+        key: it[0], label: it[1], active, sign: active ? "\u2713" : "+",
+        bg: active ? on : "var(--bg)",
+        bd: active ? on : "var(--line-strong)",
+        fg: active ? fgOn : "var(--text)",
+        on: this.toggle(it[0])
+      };
+    });
+  }
+
+  anyOn(list) { return list.some((it) => this.isOn(it[0])); }
+
+  mailOk() { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(this.state.mail); }
+
+  score() {
+    const s = this.state, c = this.C();
+    const m = s.mode;
+    const undef = c.evtOpts[0], undefP = c.partOpts[0], undefZ = c.zoneOpts[0], undefC = c.camOpts[0], undefB = c.budgetOpts[0];
+    const wantsCapt = this.isOn("captation") || this.isOn("direct");
+    const nOrg = this.labelsOf(c.org).length, nTech = this.labelsOf(c.tech).length;
+
+    const evtItems = [
+      [!!s.date || s.tbd, "date"],
+      [!!s.evt && s.evt !== undef, "type"],
+      [!!s.part && s.part !== undefP, "part"],
+      [(!!s.zone && s.zone !== undefZ) || !!s.ville.trim(), "zone"],
+      [!!s.pub, "pub"],
+      [s.msg.trim().length > 40, "msg"]
+    ];
+    const orgItems = [
+      [nOrg > 0, "org"],
+      [nOrg > 2, "org3"],
+      [!!s.budget && s.budget !== undefB, "budget"]
+    ];
+    const techItems = [
+      [nTech > 0, "tech"],
+      [nTech > 2, "tech3"],
+      [wantsCapt ? (!!s.cams && s.cams !== undefC) : nTech > 1, wantsCapt ? "cams" : "tech3"],
+      [this.labelsOf(c.livr).length > 0, "livr"]
+    ];
+
+    const tones = { event: "var(--mad)", org: "var(--mad)", tech: "var(--accent)" };
+    const defs = [["event", evtItems]];
+    if (m !== "tech") defs.push(["org", orgItems]);
+    if (m !== "orga") defs.push(["tech", techItems]);
+
+    const bars = defs.map((d) => {
+      const done = d[1].reduce((a, i) => a + (i[0] ? 1 : 0), 0);
+      return {
+        key: d[0], label: c.bars[d[0]], done, total: d[1].length,
+        pct: Math.round((done / d[1].length) * 100) + "%",
+        cols: "repeat(" + d[1].length + ",1fr)",
+        segs: d[1].map((i, n) => ({ c: n < done ? tones[d[0]] : "var(--bg-sunken)" }))
+      };
+    });
+
+    const all = defs.reduce((a, d) => a.concat(d[1]), []);
+    const contactOk = !!s.nom.trim() && this.mailOk() && s.rgpd;
+    const done = all.reduce((a, i) => a + (i[0] ? 1 : 0), 0) + (contactOk ? 2 : 0);
+    const total = all.length + 2;
+    const pct = Math.round((done / total) * 100);
+
+    const missing = [];
+    all.filter((i) => !i[0]).forEach((i) => { const t = c.missing[i[1]]; if (t && missing.indexOf(t) < 0) missing.push(t); });
+    if (!contactOk) missing.push(c.missing.contact);
+
+    let label = c.labels[1], color = "var(--blue-800)";
+    if (pct === 0) label = c.labels[0];
+    else if (contactOk && !missing.length) { label = c.labels[5]; color = "var(--blue-300)"; }
+    else if (contactOk) { label = c.labels[4]; color = "var(--blue-300)"; }
+    else if (pct >= 66) { label = c.labels[3]; color = "var(--blue-400)"; }
+    else if (pct >= 33) { label = c.labels[2]; color = "var(--blue-600)"; }
+
+    let hint;
+    if (!missing.length) hint = c.hintFull;
+    else if (contactOk) hint = c.hintReady + missing.slice(0, 2).join(c.and) + ".";
+    else hint = c.hintMissing + missing.slice(0, 2).join(c.and) + ".";
+
+    return { pct, bars, label, color, hint, contactOk, wantsCapt };
+  }
+
+  segs(n, on) {
+    const out = [];
+    for (let i = 0; i < 5; i++) out.push({ c: i < n ? on : "var(--bg-sunken)" });
+    return out;
+  }
+
+  labelsOf(list) { return list.filter((it) => this.isOn(it[0])).map((it) => it[1]); }
+
+  renderVals() {
+    const p = this.state.page, s = this.state, c = this.C();
+    const par = this.props.parite || "Deux couleurs";
+    const madVar = par === "Bleu dominant" ? "#035D9E" : "#D0A828";
+    const accentVar = par === "Ocre dominant" ? "#A8851F" : "#035D9E";
+    const sc = this.score();
+    const keys = this.stepKeys();
+    const stepTabs = keys.map((k, i) => {
+      const done = i <= s.step;
+      return {
+        num: "0" + (i + 1), label: c.steps[k],
+        col: done ? (k === "org" ? "var(--mad)" : k === "tech" ? "var(--accent)" : "var(--text)") : "var(--line)",
+        txt: done ? "var(--text)" : "var(--text-subtle)"
+      };
+    });
+    const modes = c.modes.map((m) => {
+      const active = s.mode === m[0];
+      return {
+        label: m[1], active,
+        bg: active ? "var(--text)" : "var(--bg)",
+        bd: active ? "var(--text)" : "var(--line-strong)",
+        fg: active ? "#FFFFFF" : "var(--text)",
+        on: () => this.setState({ mode: m[0], step: 0 })
+      };
+    });
+    const pubs = c.pubs.map((x) => {
+      const active = s.pub === x[0];
+      return {
+        label: x[1], active,
+        bg: active ? "var(--accent)" : "var(--bg)",
+        bd: active ? "var(--accent)" : "var(--line-strong)",
+        fg: active ? "#FFFFFF" : "var(--text)",
+        on: () => this.setState({ pub: x[0] })
+      };
+    });
+    const recap = [
+      { k: c.rk.mode, v: (c.modes.filter((m) => m[0] === s.mode)[0] || ["", ""])[1] },
+      { k: c.rk.evt, v: s.evt || c.none },
+      { k: c.rk.when, v: [(s.tbd ? c.tbdTxt : s.date) || c.tbdTxt, s.ville.trim() || s.zone || ""].filter(Boolean).join(" — ") },
+      { k: c.rk.org, v: this.labelsOf(c.org).join(", ") || c.none },
+      { k: c.rk.tech, v: this.labelsOf(c.tech).join(", ") || c.none },
+      { k: c.rk.livr, v: this.labelsOf(c.livr).join(", ") || c.none },
+      { k: c.rk.brief, v: sc.label + " \u00b7 " + sc.pct + "%" }
+    ];
+    return {
+      madVar, accentVar,
+      showChiffres: this.props.showChiffres !== false,
+      isHome: p === "home", isEv: p === "evenements", isDi: p === "dispositifs",
+      isMe: p === "methode", isRe: p === "references", isCo: p === "contact", isLegal: p === "legal",
+      goHome: this.go("home"), goEv: this.go("evenements"), goDi: this.go("dispositifs"),
+      goMe: this.go("methode"), goRe: this.go("references"), goCo: this.go("contact"), goLegal: this.go("legal"),
+      menuOpen: s.menuOpen,
+      openMenu: () => this.setState({ menuOpen: true }),
+      closeMenu: () => this.setState({ menuOpen: false }),
+      cEv: this.navCol("evenements"), ulEv: this.navUl("evenements"),
+      cDi: this.navCol("dispositifs"), ulDi: this.navUl("dispositifs"),
+      cMe: this.navCol("methode"), ulMe: this.navUl("methode"),
+      cRe: this.navCol("references"), ulRe: this.navUl("references"),
+      setFr: this.setLang("fr"), setEn: this.setLang("en"), setEs: this.setLang("es"),
+      cFr: this.langCol("fr"), cEn: this.langCol("en"), cEs: this.langCol("es"),
+      ulFr: s.lang === "fr" ? "var(--accent)" : "transparent",
+      ulEn: s.lang === "en" ? "var(--accent)" : "transparent",
+      ulEs: s.lang === "es" ? "var(--accent)" : "transparent",
+      prFr: s.lang === "fr", prEn: s.lang === "en", prEs: s.lang === "es",
+
+      scTitle: c.scTitle, scPct: sc.pct + "%", scLabel: sc.label, scColor: sc.color, scHint: sc.hint,
+      bars: sc.bars, barCols: "repeat(" + sc.bars.length + ",1fr)",
+
+      stepTabs, modes, pubs, modeHint: c.modeHint[s.mode],
+      atEvent: this.at("event"), atOrg: this.at("org"), atTech: this.at("tech"), atContact: this.at("contact"),
+      canBack: s.step > 0, canNext: s.step < keys.length - 1,
+      back: () => this.setState({ step: Math.max(0, s.step - 1) }, () => window.scrollTo(0, 0)),
+      next: () => this.setState({ step: Math.min(keys.length - 1, s.step + 1) }, () => window.scrollTo(0, 0)),
+      lBack: c.lBack, lNext: c.lNext, lSend: c.lSend,
+      notReady: !sc.contactOk,
+      subBg: sc.contactOk ? "var(--accent)" : "var(--line-strong)",
+      subCur: sc.contactOk ? "pointer" : "not-allowed",
+
+      lMode: c.lMode, lType: c.lType, lDate: c.lDate, lTbd: c.lTbd, lPart: c.lPart, lZone: c.lZone,
+      lVille: c.lVille, lPublic: c.lPublic, lBudget: c.lBudget, lCams: c.lCams, lDelai: c.lDelai,
+      lLivr: c.lLivr, lProjet: c.lProjet, phProjet: c.phProjet, lNom: c.lNom, lSoc: c.lSoc,
+      lMail: c.lMail, lTel: c.lTel, lRgpd: c.lRgpd,
+      hOrg: c.hOrg, pOrg: c.pOrg, hTech: c.hTech, pTech: c.pTech,
+      evtOpts: c.evtOpts, partOpts: c.partOpts, zoneOpts: c.zoneOpts, budgetOpts: c.budgetOpts,
+      camOpts: c.camOpts, delaiOpts: c.delaiOpts,
+      orgChips: this.chips(c.org, "mad"), techChips: this.chips(c.tech, "blue"), livrChips: this.chips(c.livr, "blue"),
+      wantsCapt: sc.wantsCapt,
+
+      vEvt: s.evt || c.evtOpts[0], onEvt: this.field("evt"),
+      vDate: s.date, onDate: this.field("date"), vTbd: s.tbd, onTbd: this.field("tbd"),
+      bgDate: s.tbd ? "var(--bg-sunken)" : "var(--bg)",
+      vPart: s.part || c.partOpts[0], onPart: this.field("part"),
+      vZone: s.zone || c.zoneOpts[0], onZone: this.field("zone"),
+      vVille: s.ville, onVille: this.field("ville"),
+      vBudget: s.budget || c.budgetOpts[0], onBudget: this.field("budget"),
+      vCams: s.cams || c.camOpts[0], onCams: this.field("cams"),
+      vDelai: s.delai || c.delaiOpts[0], onDelai: this.field("delai"),
+      vMsg: s.msg, onMsg: this.field("msg"),
+      vNom: s.nom, onNom: this.field("nom"),
+      vOrg: s.org, onOrg: this.field("org"),
+      vMail: s.mail, onMail: this.field("mail"),
+      bdMail: s.mail && !this.mailOk() ? "#C0261F" : "var(--line-strong)",
+      vTel: s.tel, onTel: this.field("tel"),
+      vRgpd: s.rgpd, onRgpd: this.field("rgpd"),
+
+      sent: s.sent, notSent: !s.sent, recap,
+      okTitle: c.okTitle, okBody: c.okBody + s.mail + ".", okAgain: c.okAgain,
+      submit: (e) => { e.preventDefault(); if (!sc.contactOk) return; this.setState({ sent: true }, () => window.scrollTo(0, 0)); },
+      resetForm: () => this.setState({ sent: false, step: 0, sel: {}, evt: "", date: "", tbd: false, part: "", zone: "", ville: "", pub: "", cams: "", delai: "", budget: "", nom: "", org: "", mail: "", tel: "", msg: "", rgpd: false })
+    };
+  }
+}
+</script>
+</body>
+</html>
